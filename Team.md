@@ -1,6 +1,6 @@
 ## Team Members
 
-[Tamar], Shira, [Sara], Rachel, Hodya and [Devorah] 
+[Tamar], [Shira], [Sara], Rachel, Hodya and [Devorah] 
 
 [Tamar]: https://github.com/tamarefrat/
 [Shira]: https://github.com/shirasegal/
