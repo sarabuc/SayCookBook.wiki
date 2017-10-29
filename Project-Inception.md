@@ -1,5 +1,5 @@
 ------
-2.)Planning and preliminary assessment:
+2) Planning and preliminary assessment:
 
 Defining the entities and users of the program. Analyzing activities. – 1 week
 
@@ -14,4 +14,12 @@ Programming User interface - 3 weeks
 Programming supervisor interface -2 weeks
 
 Overall code check and implication of the program. -2 weeks
+-----
+3) Risk Management:
+Domain| Risk | Influence | Severity  | Chance | Result | Response
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
 
