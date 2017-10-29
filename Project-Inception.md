@@ -18,8 +18,8 @@ Overall code check and implication of the program. -2 weeks
 ------
 3) Risk Management:
 
-| Domain | Risk | Influence | Severity  | Chance | Result |      Response    |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---------------:|
+| Domain | Risk | Influence | Severity  | Chance | Result |    Response   |
+|:---:|:---:|:---:|:---:|:---:|:---:|:-------------:|
 | Organizational | Exceed application requirements | Delay schedule | 3 | 2 | 6 | Reduction features |
 | Evaluations | Marketing a competing product | Lack of relevance | 1 | 10 | 10 | Market hopping and exit with a beta version for attracting customers |
 | Organizational | The money to finance the project ran out | Stopping the project until funding is obtained | 8 | 1 | 8 | Early planning of the financing sources reduces the chances, as well as obtaining bank credit and loans |
