@@ -25,6 +25,18 @@ Or any one who likes cooking and wants to help himself making it better and easi
 
 We already have been asked by many women to use and enjoy this app once it is ready.
 
+## Team values
+1. Listening to each other with an open mind without interruption 
+2. Sharing knowledge, information and experience with those who can benefit 
+3. Taking key decisions based on reasoning not rank 
+4. Expressing concerns only to those responsible for dealing with them 
+5. A responsibility culture not a blame culture 
+6. Basing our work on the ‘customer’ 
+7. Striving for continuous improvement 
+8. Behaving with integrity 
+9. Positively challenging dishonesty or destructive behaviour 
+10. No ego
+
 ## Team Communication
 Development is discussed via [Gitter], or gamil tools - email and chat.
 As some of us are working in the industry. gitter is blocked by many companies. therefore not all of us are always exposed to this tool.
