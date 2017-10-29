@@ -40,10 +40,15 @@ Overall code check and implication of the program. -2 weeks
 
 ------
 
-7) Coding Conventions: HTML, java-Script, Angular
+7) Coding Conventions: 
+HTML, 
+java-Script, <br>
+Angular - https://github.com/johnpapa/angular-styleguide <br>
+Java - https://google.github.io/styleguide/javaguide.html
 
 ------
 
 8) Main component : use case diagram : https://github.com/sarabuc/SayCookBook/blob/master/Say%20CookBook%20uml.png
+<br>
 
 ![uml](https://github.com/sarabuc/SayCookBook/blob/master/Say%20CookBook%20uml.png)
