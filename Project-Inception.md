@@ -14,7 +14,7 @@ Programming User interface - 3 weeks
 Programming supervisor interface -2 weeks
 
 Overall code check and implication of the program. -2 weeks
------
+----
 3) Risk Management:
 
 Domain| Risk | Influence | Severity  | Chance | Result | Response
