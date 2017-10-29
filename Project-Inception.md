@@ -26,4 +26,22 @@ Overall code check and implication of the program. -2 weeks
 | People | Lack of knowledge of the project team | Need for training and continuing education | 4 | 2 | 8 | Employees do not always know everything, but as long as they are willing to learn everything right |
 | Tools | Sudden need for new development tools and accessories | Delay in schedule and increase expenditure | 5 | 2 | 10 | During the project it is very possible that they will need new software tools but the delay and expenses will be minor |
 
+------
 
+4) Development environment : AngularJS, VScode.
+
+------
+
+5) Product distribution : Heroku / Firebase
+
+------
+
+6) Product sharing : https://github.com/sarabuc/SayCookBook
+
+------
+
+7) Coding Conventions: HTML, java-Script, Angular
+
+------
+
+8) Main component : use case diagram : 
