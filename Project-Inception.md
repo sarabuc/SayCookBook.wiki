@@ -18,10 +18,8 @@ Overall code check and implication of the program. -2 weeks
 ------
 3) Risk Management:
 
-Domain| Risk | Influence | Severity  | Chance | Result | Response
-|---|---|---|---|
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
+| Domain | Risk | Influence | Severity  | Chance | Result | Response |
+|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |
+
 
