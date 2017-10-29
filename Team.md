@@ -5,7 +5,7 @@
 [Tamar]: https://github.com/tamarefrat/
 [Devorah]: https://github.com/devorah1/
 [Sara]: https://github.com/sarabuc/
-
+[Shira]: https://github.com/shirasegal/
 
 ## Team Diversity
 Our team includes six students, All from Jerusalem or cities close to Jerusalem. 
