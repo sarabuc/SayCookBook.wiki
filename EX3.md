@@ -1,21 +1,18 @@
 <div dir="rtl">
 <div>
 </div>
-## 2018a Project Ideas Reviews - 23/10 (or after the strike)
+## חלוקת עבודה
 
-| # | Names                | Project Idea  | Links |
+| # | שם               | משימה  | קישור |
 |---|----------------------|---------------|-------|
-|  1|  malky & bat 7 |  Yedidim| [Slides][slides1] [Report][report1] |
-|  2|  Rut Biton&Yael Yazdi | TM COSMETICS   | [Slides][slides2] [Report][report2] |
-|  3|  Chemda Garber & Malka Neustadt | Digital signed form | [Slides][slides3] [Report][report3] |
-|  4| sara-el &yaelfl |smart cities | [Slides][slides4] [Report][report4] |
-|  5| shira aloy &aviya buskila |american laser | [Slides][slides5] [Report][report5] |
-|  6| Noami Jofen & Tamar Klor  | hyperCare  | [Slides][slides6] [Report][report6]  |
-|  7|Michal & sapir |Image Talk| [slides7] [report7]
-|  8|  Tamar & Sara |  Dr Bank   | [Slides][slides8]   [Report][report8] |
-|  9|  Tamar & Sari |  DARCEI MIRIAM   | [Slides][slides9]   [Report][report9] |
-|  10|  bracha & hodaya|  organeasier   | [Slides][slides10]   [Report][report10] |
-|  11|  Devorha & Shira|  Say CookBook| [Slides][slides11]   [Report][report11] |
+|  1|  | |  |
+|  2|   | |  |
+|  3|   ||  |
+|  4|  | |  |
+|  5| | |  |
+|  6|   | |   |
+
+
 חזרה ל[עמוד ראשי](../../../..)
 
 # פרויקט 3 – מפרט דרישות תוכנה - Software Requirements Specification
