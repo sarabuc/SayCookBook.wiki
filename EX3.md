@@ -6,11 +6,6 @@
 
 # פרויקט 3 – מפרט דרישות תוכנה - Software Requirements Specification
 
-## מטרת המשימה
-מטרת משימה זו היא לכתוב את מפרט דרישות התוכנה – Software Requirements Specification - של הפרויקט שלכם, כך שתתעדו את תהליך ניתוח הדרישות שבצעתם. מפרט זה ישמש בסיס להמשך הפיתוח, כאשר בשלבים הבאים נכתוב גם מפרטי תיכון ותכנון לפרויקט.
-
-## פירוט הציון
-ראו בהמשך.
 
 ## הנחיות הגשה כלליות
 ההגשה היא ע״י פתיחת כרטיס (issue) במערכת המשימות של מאגר הפרויקט ושיוכו למתרגל\ת.
@@ -29,7 +24,7 @@
 ## הנחיות עבודה
 
 ### כללי
-ברכותינו! הצוות שלכם מצא מוצר לפיתוח שנבחר בשלב הקודם. בפרויקט מעורבים גם הלקוח שהזמין את המוצר וגם צוות הקורס שייפגשו אתכם מדי פעם לדון במוצר המבוקש.
+
 
 במשימה זו, הצוות שלכם ינתח ויגדיר את הדרישות העיקריות למוצר התוכנה וכן יפרט דרישות סביבה של התוכנה עם סקיצות של חלק מממשק המשתמש.
 
@@ -86,9 +81,6 @@
 - סיכום סקר דרישות עם הלקוח כפסקה בעמוד הדרישות ו\או הפניה לתיעוד הסקר (למשל בדומה לתבנית שבנספח התבנית, ראו ב[ויקי לדוגמא][demorepo-srs-review] או הערות באישיו ההגשה) ותיעוד של תקשורת נוספת עם הלקוח כרישום שיחות, שרשורי מייל, תרשימים על נייר (סרוק אם צריך), משימות (issues) ובעיקר סיכום חוות דעתו של הלקוח על הדרישות כפי שהתגבשו בשלב זה.
 - נא לעדכן את המתרגל/ת בהגשת סיכום זה.
 
-#### ציונים
-
-הציון ייקבע לפי  הגשה ורישום בזמן לפי ההנחיות (5%), איכות המסמך וההצגה בסקר עם צוות הקורס (50%),  תכני עמוד ה-SRS (~~התקדמות באב טיפוס~~, סיכונים - 20%), תיקונים לפי סיכום סקר (10%), סקר וחוות דעת לקוח (15%).
 
 ### הנחיות לשימוש במסמך התבנית
 
@@ -103,25 +95,6 @@
 - תבניות מלוות לספר McConnell S.,  "Software Project Survival Guide", http://www.construx.com/Page.aspx?nid=253
 - תבניות בשימוש התעשיה בארץ.
 
-### קישורים להרחבה
-
-<p dir="ltr" markdown='1'>
-
-- Amber, [Quick UML Use Case](http://www.agiledata.org/essays/objectOrientation101.html#UMLUseCaseDiagrams) Diagrams Tutorial<br/>
-- Mike Cohn, [User Stories](http://www.mountaingoatsoftware.com/system/presentation/file/42/SDBP2006_UserStories.pdf?1267636376) (presentation)<br/>
-- Assaf Stove, [Why Should I INVEST in User Stories?](http://www.softwareandi.com/2012/03/why-should-i-invest-in-user-stories.html), Blog 2012<br/>
-- Wake, [INVEST in Good Stories, and SMART Tasks](http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/), 2003<br/>
-- Steve Yegge, [Business Requirements are Bullshit](http://steve-yegge.blogspot.com/2008/08/business-requirements-are-bullshit.html)<br/>
-- Spolsky, [Painless Functional Specifications - Part 1: Why Bother?](http://steve-yegge.blogspot.com/2008/08/business-requirements-are-bullshit.html)<br/>
-- [830-1998](http://dx.doi.org/10.1109%2FIEEESTD.1994.121431) — IEEE Recommended Practice for Software Requirements Specifications. 1998.  
 
 </p>
 
-בהצלחה!
-
-<!-- Links -->
-[coursewiki-meetings]: https://github.com/jce-il/se-class/wiki/Meetings#srs-review
-[srs-template]: ./se-proj03-srs-template.docx
-[srs-wiki-template]: https://github.com/jce-il/project-template/wiki/srs
-[demorepo-srs-review]: https://github.com/jce-il/project-template/wiki/SRS-Review-Summary
-[ReadySET]: http://readyset.tigris.org
