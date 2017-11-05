@@ -1,6 +1,6 @@
-## **Introduction**
+# **Introduction**
 
-### [Goals]
+## [Goals]
 
 Say cookbook is an application provided to manage your own recipe book in a modern way - visual and voice manage option. 
 say cookbook will run on users mobile, or any default browser.  smartphone/tablet or desktop.
@@ -22,36 +22,36 @@ App does not support:
   For example, for the action to whip eggs, the application will not have an answer to the question of how much the add-on 
   may be in the second stage of development.
 
-#### Unfulfilled requirements -
+### Unfulfilled requirements -
 
 Linking the product to the action When we asked to know each of the products related to it,
 During an operation, you can ask - how much, and the answer will be quantity from the product.
 
 
-#### Future Activities -
+### Future Activities -
 Expanding the vocabulary used by the user, and adapting each additional word to a specific command.
 Link the product to the action when you want to know each product's actions
 For example - for whipping eggs - the application will not have an answer to the question
 
-### Scope
+## Scope
 
-### Glossary
+## Glossary
 
-### Overview
+## Overview
 
-## Use cases
+# Use cases
 
-### Actor & Stakeholer Table
+## Actor & Stakeholer Table
 
-### Main Use-case Diagram
+## Main Use-case Diagram
 
-### UC1
+## UC1
 
-### UC2
+## UC2
 
-## **[User Stories]**
+# **[User Stories]**
 
-## **Other / Non-functioanl Requirements**
+# **Other / Non-functioanl Requirements**
 
 ### Environmental Requirements
 
