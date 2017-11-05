@@ -10,3 +10,6 @@
 6. As a user, I need the option of "Make recipe" for a selected recipe. The application will read upload the products/operations, including amounts and units. 
    * The app will respond according saved words, as "next", "back", "how much", "repeat". 
    * According defined interval.
+7. As a user I want to mange and organize my own recipe book according customize categories and subjects. 
+8. As a user I need the ability to search recipe by categories, name and author.  
+9. As a user I want to be to have an option to share recipes with other application users.
