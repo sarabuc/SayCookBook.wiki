@@ -13,3 +13,7 @@
 7. As a user I want to mange and organize my own recipe book according customize categories and subjects. 
 8. As a user I need the ability to search recipe by categories, name and author.  
 9. As a user I want to be to have an option to share recipes with other application users.
+בתור משתמש אני מעוניינת להציג מתכון המשמש לכמה מתכונים שונים (לדוג' בצק פריך) כך שאוכל לקבל מהמתכונים האחרים קישור למתכון זה.
+בתור משתמש אני מעוניינת למחוק מתכונים  כך שלא יהיו מתכוני זבל במאגר
+
+בתור משתמש אני מעוניינת אפשרות של דירוג הצלחת המתכון כך שאוכל לדעת שהמתכון מוצלח. 
