@@ -7,3 +7,11 @@ Application first page:
 Create new recipe:
 
 ![CreateRecipe](https://github.com/sarabuc/SayCookBook/blob/master/image%20(1).png)
+
+View Recipe:
+
+![ViewRecipe](https://github.com/sarabuc/SayCookBook/blob/master/image%20(3).png)
+
+Create Category:
+
+![Create Category](https://github.com/sarabuc/SayCookBook/blob/master/image%20(4).png)
