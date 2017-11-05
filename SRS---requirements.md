@@ -36,7 +36,8 @@ no need to go and check what is the next product / operation. say cookbook will 
 
 ## User Interface Prototype
 
-## Requirements Table (optional)
+## [Requirements Table (optional)]
 
 [goals]: https://github.com/sarabuc/SayCookBook/wiki/Goals
 [user stories]: https://github.com/sarabuc/SayCookBook/wiki/User-Stories
+[Requirements Table (optional)]:https://github.com/sarabuc/SayCookBook/wiki/Requirements-Table
