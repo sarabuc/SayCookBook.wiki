@@ -22,13 +22,13 @@ App does not support:
   For example, for the action to whip eggs, the application will not have an answer to the question of how much the add-on 
   may be in the second stage of development.
 
-####Unfulfilled requirements -
+#### Unfulfilled requirements -
 
 Linking the product to the action When we asked to know each of the products related to it,
 During an operation, you can ask - how much, and the answer will be quantity from the product.
 
 
-####Future Activities -
+#### Future Activities -
 Expanding the vocabulary used by the user, and adapting each additional word to a specific command.
 Link the product to the action when you want to know each product's actions
 For example - for whipping eggs - the application will not have an answer to the question
