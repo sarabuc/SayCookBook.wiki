@@ -59,10 +59,11 @@ For example - for whipping eggs - the application will not have an answer to the
 
 ### Additional Requirements
 
-## User Interface Prototype
+## [User Interface Prototype]
 
 ## [Requirements Table (optional)]
 
 [goals]: https://github.com/sarabuc/SayCookBook/wiki/Goals
 [user stories]: https://github.com/sarabuc/SayCookBook/wiki/User-Stories
+[User Interface Prototype]: https://github.com/sarabuc/SayCookBook/wiki/Prototype
 [Requirements Table (optional)]:https://github.com/sarabuc/SayCookBook/wiki/Requirements-Table
