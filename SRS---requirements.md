@@ -1,5 +1,9 @@
 # **Introduction**
 
+**Note: most information is done in the word document, in [this] link.**
+
+[this]: https://docs.google.com/document/d/1J5Xu2xmqEnbWAJhnx5rOFG-PGUWBjkoP94ohBFVb0Ww/edit?usp=sharing
+
 ## [Goals]
 
 Say cookbook is an application provided to manage your own recipe book in a modern way - visual and voice manage option. 
