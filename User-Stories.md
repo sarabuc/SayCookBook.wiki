@@ -13,8 +13,8 @@
 7. As a user, I want to mange and organize my own recipe book according customize categories and subjects. 
 8. As a user, I need the ability to search recipe by categories, name and author.  
 9. As a user, I want to be to have an option to share recipes with other application users.
-10.As a user, I would like to present a recipe used for several different recipes (eg Chocolate Cream) so I can get a link to this recipe from the other recipes.
-11.As a user, I would like to delete recipes so that there will not be junk recipes in the Cookbook.
-12.As a user, I want the possibility of rating the success of the recipe so that I can know that the recipe is successful.
+10. As a user, I would like to present a recipe used for several different recipes (eg Chocolate Cream) so I can get a link to this recipe from the other recipes.
+11. As a user, I would like to delete recipes so that there will not be junk recipes in the Cookbook.
+12. As a user, I want the possibility of rating the success of the recipe so that I can know that the recipe is successful.
 
 
