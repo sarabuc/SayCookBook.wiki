@@ -4,7 +4,7 @@
 
 [this]: https://docs.google.com/document/d/1J5Xu2xmqEnbWAJhnx5rOFG-PGUWBjkoP94ohBFVb0Ww/edit?usp=sharing
 
-## [Goals]
+## Goals
 
 Say cookbook is an application provided to manage your own recipe book in a modern way - visual and voice manage option. 
 say cookbook will run on users mobile, or any default browser.  smartphone/tablet or desktop.
@@ -67,7 +67,6 @@ For example - for whipping eggs - the application will not have an answer to the
 
 ## [Requirements Table (optional)]
 
-[goals]: https://github.com/sarabuc/SayCookBook/wiki/Goals
 [user stories]: https://github.com/sarabuc/SayCookBook/wiki/User-Stories
 [User Interface Prototype]: https://github.com/sarabuc/SayCookBook/wiki/Prototype
 [Requirements Table (optional)]:https://github.com/sarabuc/SayCookBook/wiki/Requirements-Table
