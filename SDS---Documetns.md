@@ -12,7 +12,7 @@ SDS - Documetns
  *user manual
  *sds
  *SDS Review Summary
- *UML Modeling
+## UML Modeling
 
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
@@ -26,7 +26,7 @@ SDS - Documetns
 
 ## Non-functional Requirements
 
-## Security
+### Security
 
 ## Initial Test Plan (optional)
 
