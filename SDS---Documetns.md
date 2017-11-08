@@ -1,12 +1,12 @@
 SDS - Documetns
 
-SDS - Software Design Specification
+# SDS - Software Design Specification
 
-Introduction Document Goals
+## Introduction Document Goals
 
-Main Product Features & Capabilities
+## Main Product Features & Capabilities
 
-Related Documentation
+## Related Documentation
 
 Risk Management
 user manual
