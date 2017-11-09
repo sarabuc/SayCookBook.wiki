@@ -16,7 +16,7 @@ Designing UI & UX -2 weeks
 Overall code check and implication of the program. -2 weeks
 
 ------
-###Place 1
+# Place1
 3) Risk Management:
 
 |Domain|Risk|Influence|Severity|Chance|Result|Response|
