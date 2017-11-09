@@ -31,4 +31,4 @@ SDS - Documetns
 ## Initial Test Plan (optional)
 
 ## Wireframes
-[Risk Management]: https://github.com/sarabuc/SayCookBook/wiki/Project-Inception
+[Risk Management]: https://github.com/sarabuc/SayCookBook/wiki/Project-Inception#3risk-management
