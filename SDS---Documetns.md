@@ -8,7 +8,7 @@ SDS - Documetns
 
 ## Related Documentation
 
- *Risk Management
+ *[Risk Management]
  *user manual
  *sds
  *SDS Review Summary
@@ -31,3 +31,4 @@ SDS - Documetns
 ## Initial Test Plan (optional)
 
 ## Wireframes
+[Risk Management]: https://github.com/sarabuc/SayCookBook/wiki/Project-Inception
