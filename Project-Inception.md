@@ -1,5 +1,5 @@
 ------
-2) Planning and preliminary assessment:
+# 2) Planning and preliminary assessment:
 
 Defining the entities and main flow of the program. Analyzing activities. – 1 week
 
