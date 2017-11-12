@@ -1,7 +1,12 @@
-#Software Design Specification
+###Software Design Specification
 
 This document serves us as a documentation, and a guideline to the implementation of our product, and supply a snapshot of the intended system from multiple points of view.    
 
+|   *   |**Capability**  |**Description**             | **Risk Level**  |   **Risk Description**|       
+| ----- | -------------- | -------------------------- | --------------- | ----------------------|
+|1|||||
+|   *   |**Main ability**  |**Description**             | **Risks**                            |         
+| ----- | ------------ | ------------------------------ | ------------------------------------ | 
 
 ## Document Goals
 * **Data Base** - The Db is an important feature of our product, so we'll work on it after the server is up and running.
