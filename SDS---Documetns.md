@@ -8,9 +8,9 @@ SDS - Documetns
 
 ### Design Main Goals: 
 - User friendly - The app would be easy to use and intuitive, even for young cooker.
-- Flexible code - The Code is organised such is that it's easy to manipulate it later and it's simple enough to add features as needed.
-- Automatic updates - Built in the system settings.
 - Collaboration between users - sharing recipes and categories between users
+- Flexible code - The Code is organised such is that it's easy to manipulate it later and it's simple enough to add features as needed.
+- Keeping our project medullary.
 
 ### Main Product Features & Capabilities:
 
