@@ -28,7 +28,7 @@ The following diagram contains the physical components that are used in the appl
 * The client side is implemented by angular 2.
 * The server side is implemented by json.
 * The DB contains the code, SQL tables and any new project or comment, added by the users.
-<img src="https://drive.google.com/open?id=13eWcGfLvTVuHwok84FjLCZpRoAqZu5QK">
+<img src="https://github.com/sarabuc/SayCookBook/blob/master/deploymentdiagram2.jpg">
 
 ## Deployment Diagrams
 
