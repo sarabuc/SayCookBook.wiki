@@ -20,7 +20,7 @@ SDS - Documetns
 
 ## CRC Cards & Class Diagrams
 
-## Behaviour : Sequence and/or State Diagrams
+## Behaviour : [Sequence and/or State Diagrams]
 
 ## Persistence
 
@@ -32,3 +32,4 @@ SDS - Documetns
 
 ## Wireframes
 [Risk Management]: https://github.com/sarabuc/SayCookBook/wiki/Project-Inception#3risk-management
+[Sequence and/or State Diagrams]: https://github.com/sarabuc/SayCookBook/blob/master/sequence%20diagram.pdf
