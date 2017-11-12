@@ -4,8 +4,6 @@ SDS - Documetns
 
 ## Introduction Document Goals
 
-### Main Product Features & Capabilities
-
 ### Design Main Goals: 
 - User friendly - The app would be easy to use and intuitive, even for young cooker.
 - Flexible code - The Code is organised such is that it's easy to manipulate it later and it's simple enough to add features as needed.
