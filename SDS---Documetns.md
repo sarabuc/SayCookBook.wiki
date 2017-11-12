@@ -38,8 +38,15 @@ The following diagram contains the physical components that are used in the appl
 
 ## Persistence
 
-## Non-functional Requirements
+## Nonfunctional requirement
 
+|  -  | **Requirement** | **Description** |
+| --- | --- | ---|
+|1|Accessibility|Easy and simple to use design for a better user experience.|
+|2|Backup|Ensure our database safety in case of a data loss event.|
+|3|Compatibility|Supporting as many browsers from different platforms.|
+|4|Documentation|Reasonable documentation with functional specifications.|
+|5|Price|Free of charge, anyone can use it.|
 ### Security
 
 ## Initial Test Plan (optional)
