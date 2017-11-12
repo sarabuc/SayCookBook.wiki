@@ -37,7 +37,7 @@ The following diagram contains the physical components that are used in the appl
 * The DB contains the code, SQL tables and any new project or comment, added by the users.
 <img src="https://github.com/sarabuc/SayCookBook/blob/master/deploymentdiagram2.jpg">
 
-## Deployment Diagrams
+
 
 ## CRC Cards & Class Diagrams
 
