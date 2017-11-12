@@ -47,6 +47,10 @@ The following diagram contains the physical components that are used in the appl
 |3|Compatibility|Supporting as many browsers from different platforms.|
 |4|Documentation|Reasonable documentation with functional specifications.|
 |5|Price|Free of charge, anyone can use it.|
+|6|DataBase|the system will store/update the database for every action that deals with the DB.|
+|5|Price|Free of charge, anyone can use it.|
+|5|Price|Free of charge, anyone can use it.|
+|5|Price|Free of charge, anyone can use it.|
 ### Security
 
 ## Initial Test Plan (optional)
