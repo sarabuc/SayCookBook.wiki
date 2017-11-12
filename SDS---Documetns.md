@@ -78,11 +78,8 @@ All classes will include <br/>
 |6|DataBase|the system will store/update the database At the request of the user in end of action.|
 |7|Backup|Ensure our database safety in case of a data loss event.|
 
-### Security
-
 ## Initial Test Plan (optional)
 
-## Wireframes
 [Risk Management]: https://github.com/sarabuc/SayCookBook/wiki/Project-Inception#3risk-management
 [Sequence and/or State Diagrams]: https://github.com/sarabuc/SayCookBook/blob/master/sequence%20diagram.pdf
 [User Manual]: https://github.com/sarabuc/SayCookBook/wiki/User-manual----Help
