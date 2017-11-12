@@ -18,7 +18,8 @@ SDS - Documetns
 user logs in through browser or mobile-browser to server and server connected to data base 
 Our DB & Login will be provided by "MySQL DB"
 
-<img src="https://drive.google.com/open?id=13eWcGfLvTVuHwok84FjLCZpRoAqZu5QK>
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/deployment%20diagram.png">
+
 
 # or...
 The following diagram contains the physical components that are used in the application and the type of interfaces between them.
@@ -27,7 +28,7 @@ The following diagram contains the physical components that are used in the appl
 * The client side is implemented by angular 2.
 * The server side is implemented by json.
 * The DB contains the code, SQL tables and any new project or comment, added by the users.
-<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/deployment%20diagram.png">
+<img src="https://drive.google.com/open?id=13eWcGfLvTVuHwok84FjLCZpRoAqZu5QK">
 
 ## Deployment Diagrams
 
