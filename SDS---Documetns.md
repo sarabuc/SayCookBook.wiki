@@ -16,7 +16,7 @@ SDS - Documetns
 ### Main Product Features & Capabilities:
 
 |Num|Requirements|Kind|Degree|
-|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|
 |1| Create/Delete/Edit category | functional | 1 |
 |2| Create/Delete/Edit recipe | functional | 1 |
 |3| Search recipe | functional | 1 |
