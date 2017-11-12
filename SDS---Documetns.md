@@ -64,4 +64,4 @@ The following diagram contains the physical components that are used in the appl
 ## Wireframes
 [Risk Management]: https://github.com/sarabuc/SayCookBook/wiki/Project-Inception#3risk-management
 [Sequence and/or State Diagrams]: https://github.com/sarabuc/SayCookBook/blob/master/sequence%20diagram.pdf
-[User Manual]: https://github.com/sarabuc/SayCookBook/wiki/User-manual---Help
+[User Manual]: https://github.com/sarabuc/SayCookBook/wiki/User-manual----Help
