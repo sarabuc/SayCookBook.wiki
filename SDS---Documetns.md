@@ -10,7 +10,7 @@ SDS - Documetns
 - User friendly - The app would be easy to use and intuitive, even for young cooker.
 - Flexible code - The Code is organised such is that it's easy to manipulate it later and it's simple enough to add features as needed.
 - Automatic updates - Built in the system settings.
-- Medical information - Medical data entered by the user would be secured and will stay inside the app.
+- Collaboration between users - sharing recipes and categories between users
 
 ### Main Product Features & Capabilities:
 
