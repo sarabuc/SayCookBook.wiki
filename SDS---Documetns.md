@@ -2,11 +2,6 @@ SDS - Documetns
 
 # SDS - Software Design Specification
 
-|	Capability|	Description|	Risk Level|	Risk Level|
-|||||
-|   *   |**Capability**  |**Description**             | **Risk Level**                            |   **Risk Level**|       
-| ----- | ------------ | ------------------------------ | ------------------------------------ | ---------------------|
-
 ## Introduction Document Goals
 
 ### Main Product Features & Capabilities
