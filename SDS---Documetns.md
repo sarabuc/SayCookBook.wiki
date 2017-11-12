@@ -20,13 +20,13 @@ SDS - Documetns
 |1| Create/Delete/Edit category | functional | 1 |
 |2| Create/Delete/Edit recipe | functional | 1 |
 |3| Search recipe | functional | 1 |
-|4| Implement Read/Voice action | functional |  | 1 |
-|5| Select the reading rate | Performance |  | 2 |
+|4| Implement Read/Voice action | functional | 1 |
+|5| Select the reading rate | Performance | 2 |
 |6| Choose voice | functional | 2 |
-|7| Choose language | functional |  | 2 |
-|8| Sharing recipe to user application | functional |  | 2 |
-|9| Sharing a recipe on an external network | functional |  | 3 |
-|10| Buying a recipe | functional |  | 3 |
+|7| Choose language | functional | 2 |
+|8| Sharing recipe to user application | functional | 2 |
+|9| Sharing a recipe on an external network | functional | 3 |
+|10| Buying a recipe | functional | 3 |
 
 ## Related Documentation
 
