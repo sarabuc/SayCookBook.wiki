@@ -7,11 +7,11 @@ SDS - Documetns
 ### Main Product Features & Capabilities
 
 ### Design Main Goals: 
-- Application – build a professional application is very important for us because it’s the big job in our project the app will be designed for Apple and Android users. 
-- Data Base - The Db is a very important feature of our product, so we'll work on it after the app have 50% complete, we have a DB but it saves on excel documents, we will Replace the excel documenters to professional DB. •	Facebook Connect - We will learn to use Facebook connection and interface • Data Import and Export - Build and data engine to import and export data from the application. 
-- Pull Data from application - Implement data pulling from application and saving it to the DB 
-- Web Oriented Application - Upgrade the application to pull data from the server using the web.(for update the other users about the new updates that Occurs in real time) 
-- Verification Engine - Build an engine to Verify users and needed data
+- User friendly - The app would be easy to use and intuitive, even for the elderly.
+- Similar GUI - Design resembling the one already implemented in their website.
+- Flexible code - The Code is organised such is that it's easy to manipulate it later and it's simple enough to add features as needed.
+- Automatic updates - Built in the system settings.
+- Medical information - Medical data entered by the user would be secured and will stay inside the app.
 
 ### Main Product Features & Capabilities:
 
