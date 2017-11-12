@@ -13,12 +13,26 @@ SDS - Documetns
 - Web Oriented Application - Upgrade the application to pull data from the server using the web.(for update the other users about the new updates that Occurs in real time) 
 - Verification Engine - Build an engine to Verify users and needed data
 
+### Main Product Features & Capabilities:
+
+|Num|Requirements|Kind|Degree|
+|:---:|:---:|:---:|:---:|:---:|
+|1| Create/Delete/Edit category | functional | 1 |
+|2| Create/Delete/Edit recipe | functional | 1 |
+|3| Search recipe | functional | 1 |
+|4| Implement Read/Voice action | functional |  | 1 |
+|5| Select the reading rate | Performance |  | 2 |
+|6| Choose voice | functional | 2 |
+|7| Choose language | functional |  | 2 |
+|8| Sharing recipe to user application | functional |  | 2 |
+|9| Sharing a recipe on an external network | functional |  | 3 |
+|10| Buying a recipe | functional |  | 3 |
+
 ## Related Documentation
 
  * [Risk Management]
  * [User Manual]
- * sds
- * SDS Review Summary
+
 
 ## UML Diagrams
 ### Deployment Diagrams
