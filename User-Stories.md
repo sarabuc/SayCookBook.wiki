@@ -11,8 +11,7 @@
    products/operations, including amounts and units.  
    * The app will respond according saved words, as "next", "back", "how much", "repeat". 
    * According defined interval.
-***
-
+    
     so I can pre-prepare all the products required for baking and prepare the recipe without having to look at a cookbook
 7. As a user, I want to find a recipe by name so I can easily find a recipe. 
 8. As a user, I want to be to have an option to share recipes with other application users, so others can view and share recipes.
