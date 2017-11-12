@@ -43,14 +43,13 @@ The following diagram contains the physical components that are used in the appl
 |  -  | **Requirement** | **Description** |
 | --- | --- | ---|
 |1|Accessibility|Easy and simple to use design for a better user experience.|
-|2|Backup|Ensure our database safety in case of a data loss event.|
+|2|Responsiveness|Update DB only by user request and save favorites|
 |3|Compatibility|Supporting as many browsers from different platforms.|
 |4|Documentation|Reasonable documentation with functional specifications.|
-|5|Price|Free of charge, anyone can use it.|
-|6|DataBase|the system will store/update the database for every action that deals with the DB.|
-|5|Price|Free of charge, anyone can use it.|
-|5|Price|Free of charge, anyone can use it.|
-|5|Price|Free of charge, anyone can use it.|
+|5|Price|Free or cheap, anyone can use it.|
+|6|DataBase|the system will store/update the database At the request of the user in end of action.|
+|7|Backup|Ensure our database safety in case of a data loss event.|
+
 ### Security
 
 ## Initial Test Plan (optional)
