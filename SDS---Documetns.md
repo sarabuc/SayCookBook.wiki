@@ -53,8 +53,16 @@ The following diagram contains the physical components that are used in the appl
 <img src="https://github.com/sarabuc/SayCookBook/blob/master/deploymentdiagram2.jpg">
 
 
+## Class Diagrams
 
-## CRC Cards & Class Diagrams
+### Note: 
+All classes will include <br/>
+      1. id and version columns.<br/>
+      2. Getters, Setters and Cunstructures
+<br/><br/>
+
+
+<img src="https://github.com/sarabuc/SayCookBook/blob/master/classDiagram.png">
 
 ## Behaviour : [Sequence and/or State Diagrams]
 
