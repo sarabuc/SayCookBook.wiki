@@ -26,7 +26,7 @@ SDS - Documetns
 |7| Choose voice | functional | 2 |
 |8| Choose language | functional | 2 |
 |9| Sharing recipe to user application | functional | 2 |
-[10]| Data backup | Securing | 2 |
+|10| Data backup | Securing | 2 |
 |11| Sharing a recipe on an external network | functional | 3 |
 |12| Buying a recipe | functional | 3 |
 
