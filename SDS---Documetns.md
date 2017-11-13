@@ -62,6 +62,8 @@ All classes will include <br/>
 
 ## Persistence
 
+<img src="https://github.com/sarabuc/SayCookBook/blob/master/image.png">
+
 ## Nonfunctional requirement
 
 |  -  | **Requirement** | **Description** |
