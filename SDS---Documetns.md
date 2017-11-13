@@ -1,4 +1,4 @@
-SDS - Documetns
+
 
 # SDS - Software Design Specification
 
@@ -33,8 +33,8 @@ SDS - Documetns
  * [User Manual]
 
 
-## UML Diagrams
-### Deployment Diagrams
+# UML Diagrams
+## Deployment Diagrams
 
 
 
@@ -44,7 +44,7 @@ The following diagram contains the physical components that are used in the appl
 * The client side is implemented by angular 2.
 * The server side is implemented by json.
 * The DB contains the code, SQL tables and any new project or comment, added by the users.
-<img src="https://github.com/sarabuc/SayCookBook/blob/master/New%20Deployment%20Diagram.jpg">
+# <img src="https://github.com/sarabuc/SayCookBook/blob/master/New%20Deployment%20Diagram.jpg">
 
 
 ## Class Diagrams
