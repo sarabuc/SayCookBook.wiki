@@ -76,8 +76,7 @@ All classes will include <br/>
 
 ## Initial Test Plan (optional)
 In order to make sure that our app is doing the right thing there is a need in tests.
-* Test app with various Android versions.
-* Test app with various devices.
+* Test app with different device sizes.
 * Test the database by trying to save a lot of information and see how we maintain it effectively.
 #### Trivial functionality testing:
 * Login.
