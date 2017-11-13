@@ -1,3 +1,4 @@
+SDS - Documetns
 
 # SDS - Software Design Specification
 
@@ -74,6 +75,18 @@ All classes will include <br/>
 |7|Backup|Ensure our database safety in case of a data loss event.|
 
 ## Initial Test Plan (optional)
+In order to make sure that our app is doing the right thing there is a need in tests.
+* Test app with various Android versions.
+* Test app with various devices.
+* Test the database by trying to save a lot of information and see how we maintain it effectively.
+#### Trivial functionality testing:
+* Login.
+* create/delete/edit recipes.
+* Implement Read/Voice action.
+* Data backup.
+* Testing the application with the client framework.
+* final Bug Fix.
+* Present the final project to the client.
 
 [Risk Management]: https://github.com/sarabuc/SayCookBook/wiki/Project-Inception#3risk-management
 [Sequence and/or State Diagrams]: https://github.com/sarabuc/SayCookBook/blob/master/sequence%20diagram.pdf
