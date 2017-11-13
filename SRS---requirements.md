@@ -39,11 +39,41 @@ For example - for whipping eggs - the application will not have an answer to the
 
 ## Scope
 
+The app is a digital voice book.
+The application includes a LOCAL STORAGE database (for storing preferred and used recipes) with cloud backup, GUI for convenience and customer requirements.
+The application is written on an ANGULAR2 basis to fit both smart and home computer devices.
+The app is for housewives, cooking and baking enthusiasts, and is suitable for children who are interested in kitchen ....
+
 ## Glossary
+
+* User - An entity that is capable of performing operations in the system.
+* Ingredients - List of products to prepare a recipe.
+* Preparation - A list of actions detailing the instructions for preparing the recipe using the ingredients.
+* Recipe - ingredients and preparation that provide the basic information for preparing a particular dish.
+* Cook-someone prepares a food.
 
 ## Overview
 
+In this document we will describe our site project in great detail, see the Use Cases chart, the User Stories table, and write down our requirements.
+And the documents related to the system are: documentation of requirements, project proposal and additional links.
+
 # Use cases
+## Table of players and stakeholders and their goals
+| # | Name of player     | Goals |
+|---|-------------------------|------------|
+| 1 |  cooker|Recipe Feed |
+| 2 |  | Request a recipe|
+| 3 |  | Request to read the next action|
+| 4 |  | Request to repeat the previous action|
+| 5 |  |Receive product quantity information in the recipe |
+| 6 |  | Obtain information about an operation with a particular product|
+| 7 |  | Share the recipe to another user.|
+| 8 |  | Delete Recipe|
+| 9 |  | Upload recipe image|
+| 10 |  | Changing recipe quantities|
+
+
+
 
 ## Actor & Stakeholer Table
 
