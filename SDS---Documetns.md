@@ -1,4 +1,3 @@
-SDS - Documetns
 
 # SDS - Software Design Specification
 
