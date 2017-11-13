@@ -80,11 +80,11 @@ In order to make sure that our app is doing the right thing there is a need in t
 * Test the database by trying to save a lot of information and see how we maintain it effectively.
 #### Trivial functionality testing:
 * Login.
-* create/delete/edit recipes.
+* Create/Delete/Edit recipes.
 * Implement Read/Voice action.
 * Data backup.
 * Testing the application with the client framework.
-* final Bug Fix.
+* Final Bug Fix.
 * Present the final project to the client.
 
 [Risk Management]: https://github.com/sarabuc/SayCookBook/wiki/Project-Inception#3risk-management
