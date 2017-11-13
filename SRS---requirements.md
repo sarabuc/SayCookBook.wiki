@@ -80,7 +80,7 @@ And the documents related to the system are: documentation of requirements, proj
 ## Main Use-case Diagram
 
 ### UML diagram
-<img src="https://drive.google.com/open?id=0ByHOqcCCD6PGWmc1Qkw4UUc3YUE">
+<img src="https://github.com/sarabuc/SayCookBook/blob/master/uml-SayCookBook.png">
 
 
 ## UC1
