@@ -58,7 +58,7 @@ In this document we will describe our site project in great detail, see the Use 
 And the documents related to the system are: documentation of requirements, project proposal and additional links.
 
 # Use cases
-## Table of players and stakeholders and their goals
+## Actor & Stakeholer Table
 | # | Name of player     | Goals |
 |---|-------------------------|------------|
 | 1 |  cooker|Recipe Feed |
@@ -75,9 +75,13 @@ And the documents related to the system are: documentation of requirements, proj
 
 
 
-## Actor & Stakeholer Table
+
 
 ## Main Use-case Diagram
+
+### UML diagram
+<img src="https://drive.google.com/open?id=0ByHOqcCCD6PGWmc1Qkw4UUc3YUE">
+
 
 ## UC1
 
