@@ -50,5 +50,5 @@ Java - https://google.github.io/styleguide/javaguide.html
 8) Main component : use case diagram : https://github.com/sarabuc/SayCookBook/blob/master/Say%20CookBook%20uml.png
 <br>
 
-![uml](https://github.com/sarabuc/SayCookBook/blob/master/Say%20CookBook%20uml.png)
 [link to material]: https://github.com/jce-il/se-class-materials/tree/master/lab
+![uml](https://github.com/sarabuc/SayCookBook/blob/master/Say%20CookBook%20uml.png)
