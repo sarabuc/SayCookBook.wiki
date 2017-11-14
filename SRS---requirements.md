@@ -97,25 +97,24 @@ And the documents related to the system are: documentation of requirements, proj
 | 8 | Successful termination conditions |Displays the requested recipe |
 | 9 |Termination failure conditions  |Notice that the recipe is not found |
 | 10 |  A major success scenario| 1. The system displays a main screen with catalog and search option 2. Cooker enters the name of the recipe 3. The system displays adjustments 4. The cooker selects a match and a request to display the recipe 5. The recipe is displayed|
-|11|Extensions (Errors)|The system can not find the recipe       
-      3A.1. There is an error typing the name of the recipe
-      3A.2. There is no such recipe in the database|
+|11|Extensions (Errors)|The system can not find the recipe 3A.1. There is an error typing the name of the recipe 3A.2. There is no such recipe in the database|
 |12|Alternative scenarios|2 Cooker feeds keywords or category to find recipe.|
 
-
-
-
-
-
-
-
-
-
-
-     
-
-
 ## UC2
+| # | Name of player     | Goals |
+|---|-------------------------|------------|
+| 1 | Main Player|Cooker |
+| 2 |Purpose  |The cook wants a recipe from the recipe pool in the app|
+| 3 | Scope and level |user |
+| 4 | Stakeholders and interests |Cooker - to find a recipe|
+| 5 | Description | The cook performs a search according to certain criteria: * According to the products in his possession * By recipe name * By keywords|
+| 6 |Trigger  |The cook goes into the system |
+| 7 |  Prerequisites|The cook enters the home page and from there opens the Recipe Finding menu|
+| 8 | Successful termination conditions |Displays the requested recipe |
+| 9 |Termination failure conditions  |Notice that the recipe is not found |
+| 10 |  A major success scenario| 1. The system displays a main screen with catalog and search option 2. Cooker enters the name of the recipe 3. The system displays adjustments 4. The cooker selects a match and a request to display the recipe 5. The recipe is displayed|
+|11|Extensions (Errors)|The system can not find the recipe 3A.1. There is an error typing the name of the recipe 3A.2. There is no such recipe in the database|
+|12|Alternative scenarios|2 Cooker feeds keywords or category to find recipe.|
 
 # **[User Stories]**
 
