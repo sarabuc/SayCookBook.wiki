@@ -234,9 +234,9 @@ Create Category:
 [User Interface Prototype]: https://github.com/sarabuc/SayCookBook/wiki/Prototype
 [Requirements Table (optional)]:https://github.com/sarabuc/SayCookBook/wiki/Requirements-Table
 
-[Tamar Efrat] :https://github.com/sarabuc/SayCookBook/wiki/Team
-[Dvora Arbivo] : https://github.com/devorah1/
-[Shira Segal] :https://github.com/shirasegal/
-[Rachel Abu] : https://github.com/racheliabbou
+[Tamar Efrat]: https://github.com/sarabuc/SayCookBook/wiki/Team
+[Dvora Arbivo]: https://github.com/devorah1/
+[Shira Segal]: https://github.com/shirasegal/
+[Rachel Abu]: https://github.com/racheliabbou
 [Sara Erenraich]: https://github.com/sarabuc/
 [Hodaya Dahary]
