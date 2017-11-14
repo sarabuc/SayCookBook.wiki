@@ -228,12 +228,37 @@ Create Category:
 |13| Choose language | functional |  | 3 |
 |14| Choose voice | functional |  | 2 |
 
+
+# SRS Review
+| # |    |  |
+|---|-------------------------|------------|
+| 1 |Name of project|SayCookBook |
+| 2 |Customer representatives (reviewers)|Pnina Schwartz|
+| 3 | The date and place of the meeting |Correspondence via e-mail |
+| 4 |Participants' names|An email that writes to our entire correspondence group|
+
+##[Our correspondence]
+
+### Points raised in the survey
+| # |    |  
+|---|-------------------------|
+| 1 |Is there a need to limit the amount of recipes or perhaps require payment of a certain amount|
+| 2 |Allow each user access to any action or yes to require certain permissions for "dangerous"|
+| 3 |The importance of the "friendliness" of the application and the user experience |
+| 4 |Various search options and extended functionality|
+
+### Table of tasks from the survey 
+| # |  Topic  | Action required |Responsibly|
+|---|-------------------------|------------|------------|
+| 1 |Application functionality|Final decision on application performance|all the group|
+| 2 |User experience|PROTOTYPE design and dispatch to customer|Dvora|
+
 [Team Member]: https://github.com/sarabuc/SayCookBook/wiki/Team
 [ng-speech-recognition]: https://www.npmjs.com/package/ng-speech-recognition
 [user stories]: https://github.com/sarabuc/SayCookBook/wiki/User-Stories
 [User Interface Prototype]: https://github.com/sarabuc/SayCookBook/wiki/Prototype
 [Requirements Table (optional)]:https://github.com/sarabuc/SayCookBook/wiki/Requirements-Table
-
+[Our correspondence]: https://drive.google.com/open?id=108BYpbqZUog-RUprT6unKz_A1PXLyXZf
 [Tamar Efrat]: https://github.com/sarabuc/SayCookBook/wiki/Team
 [Dvora Arbivo]: https://github.com/devorah1/
 [Shira Segal]: https://github.com/shirasegal/
