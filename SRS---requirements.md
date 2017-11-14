@@ -91,10 +91,7 @@ And the documents related to the system are: documentation of requirements, proj
 | 2 |Purpose  |The cook wants a recipe from the recipe pool in the app|
 | 3 | Scope and level |user |
 | 4 | Stakeholders and interests |Cooker - to find a recipe|
-| 5 | Description | The cook performs a search according to certain criteria:
-* According to the products in his possession
-* By recipe name
-* By keywords|
+| 5 | Description | The cook performs a search according to certain criteria: * According to the products in his possession * By recipe name * By keywords|
 | 6 |Trigger  |The cook goes into the system |
 | 7 |  Prerequisites|The cook enters the home page and from there opens the Recipe Finding menu|
 | 8 | Successful termination conditions |Displays the requested recipe |
