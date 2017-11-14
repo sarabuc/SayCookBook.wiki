@@ -10,7 +10,7 @@ SayCookBook - For more information, please visit our homepage in the README file
 
 You can go to our main wiki page and read more about the team members. [Team Member]
 * [Tamar Efrat]
-* [Dvora Arbivo]
+* [Devorah]
 * [Shira Segal]
 * [Rachel Abu]
 * [Sara Erenraich]
@@ -260,7 +260,7 @@ Create Category:
 [Requirements Table (optional)]:https://github.com/sarabuc/SayCookBook/wiki/Requirements-Table
 [Our correspondence]: https://drive.google.com/open?id=108BYpbqZUog-RUprT6unKz_A1PXLyXZf
 [Tamar Efrat]: https://github.com/sarabuc/SayCookBook/wiki/Team
-[Dvora Arbivo]: https://github.com/devorah1/
+[Devorah]: https://github.com/devorah1/
 [Shira Segal]: https://github.com/shirasegal/
 [Rachel Abu]: https://github.com/racheliabbou
 [Sara Erenraich]: https://github.com/sarabuc/
