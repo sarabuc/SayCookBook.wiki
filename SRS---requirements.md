@@ -85,7 +85,7 @@ And the documents related to the system are: documentation of requirements, proj
 
 ## UC1-Request a recipe
 
-| # | Name of player     | Goals |
+| # |    |  |
 |---|-------------------------|------------|
 | 1 | Main Player|Cooker |
 | 2 |Purpose  |The cook wants a recipe from the recipe pool in the app|
@@ -100,21 +100,21 @@ And the documents related to the system are: documentation of requirements, proj
 |11|Extensions (Errors)|The system can not find the recipe 3A.1. There is an error typing the name of the recipe 3A.2. There is no such recipe in the database|
 |12|Alternative scenarios|2 Cooker feeds keywords or category to find recipe.|
 
-## UC2
-| # | Name of player     | Goals |
+## UC2-Request to read a recipe
+| # |    | |
 |---|-------------------------|------------|
 | 1 | Main Player|Cooker |
-| 2 |Purpose  |The cook wants a recipe from the recipe pool in the app|
+| 2 |Purpose  |The cook is interested in reading the recipe and its actions|
 | 3 | Scope and level |user |
-| 4 | Stakeholders and interests |Cooker - to find a recipe|
-| 5 | Description | The cook performs a search according to certain criteria: * According to the products in his possession * By recipe name * By keywords|
-| 6 |Trigger  |The cook goes into the system |
-| 7 |  Prerequisites|The cook enters the home page and from there opens the Recipe Finding menu|
-| 8 | Successful termination conditions |Displays the requested recipe |
-| 9 |Termination failure conditions  |Notice that the recipe is not found |
-| 10 |  A major success scenario| 1. The system displays a main screen with catalog and search option 2. Cooker enters the name of the recipe 3. The system displays adjustments 4. The cooker selects a match and a request to display the recipe 5. The recipe is displayed|
-|11|Extensions (Errors)|The system can not find the recipe 3A.1. There is an error typing the name of the recipe 3A.2. There is no such recipe in the database|
-|12|Alternative scenarios|2 Cooker feeds keywords or category to find recipe.|
+| 4 | Stakeholders and interests |The cooker - to make it easier to prepare a recipe|
+| 5 | Description |If the cook wants to read a recipe, he can ask the application for the following services: *Next action *The previous action *Repeat the last action *Recipe components *Instructions|
+| 6 |Trigger  |The cook selects a recipe reading option|
+| 7 |  Prerequisites|The cook chose a recipe or introduced a new recipe|
+| 8 | Successful termination conditions |The application tells the user the requested service |
+| 9 |Termination failure conditions  |After a few seconds the system will notify the cooker: "You have not received an appropriate request, you can ask for help"|
+| 10 |  A major success scenario|The cook asks to start reading the ingredients. *The system plays the first component. *The cooker says "next product" to hear the next component *The system plays the following component. *Return to Section 3 until the components have been read. *Cooker says "next step" *The system reads the preparatory stage. *Return to Section 6 if the preparation has not yet been completed. *The system announces the completion of the preparation of the recipe.|
+|11|Extensions (Errors)|4a The system does not accept or understand input from the user 4A.1. After a few seconds the system prompts the user to come back again 4a.2. The system gives the user help words that he can play and perform.|
+|12|Alternative scenarios|3.A. The user says "again" - the system reads the last product again 3.b. The user says "previous product" - the system repeats and reads the previous component 6. a. The user says "again" - the system reread the last step 6. b. The user says "the previous step" - the system repeats and reads the previous step|
 
 # **[User Stories]**
 
