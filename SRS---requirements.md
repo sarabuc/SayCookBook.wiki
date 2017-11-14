@@ -118,18 +118,62 @@ And the documents related to the system are: documentation of requirements, proj
 
 # **[User Stories]**
 
+
+<br/> 
+
+1. As a user, I need to be able to access the app through my smartphone, so it will be available to me everywhere.
+2. As a user, I need to be able to view my existing recipes, with a category base division, so I can easily find a recipe.
+3. As a user, I want to have an option of a favorite list of recipes, add and remove. and be able of a quick search to them, so that the more useful recipes are more readily available.
+4. As a user, I need the ability to create new recipe, including products and operations, by typing or reading upload.and categories my recipe,so I can keep my personal recipes in a recipe book.
+5. As a user, I need to be able to update my recipe ,so I can upgrade and fix existing recipes.
+6. As a user, I need the option of "Make recipe" for a selected recipe. The application will read upload the 
+   products/operations, including amounts and units.  
+   * The app will respond according saved words, as "next", "back", "how much", "repeat". 
+   * According defined interval.
+    
+    so I can pre-prepare all the products required for baking and prepare the recipe without having to look at a cookbook
+7. As a user, I want to find a recipe by name so I can easily find a recipe. 
+8. As a user, I want to be to have an option to share recipes with other application users, so others can view and share recipes.
+9. As a user, I would like to present a recipe used for several different recipes (eg Chocolate Cream) so I can get a link to this recipe from the other recipes.
+10. As a user, I would like to delete recipes so that there will not be junk recipes in the Cookbook.
+
 # **Other / Non-functioanl Requirements**
 
-### Environmental Requirements
+# Requirements
+## Software and hardware requirements
+### Software requirements
+* MySQL database
+* Angular2 development 
+* using audio libraries and [ng-speech-recognition]
+* Payment interface -https://github.com/musale/angular2paypal by payPal
+* Sharing interface,  
+* Github development environment.
+* Until the project is submitted, the application code will be stored in GitHub.
+### Hardware requirements
+* The device should support loudspeaker and audio
 
-### Hardware Requirements
+## General requirements, support and performance
+### Code quality
+* The code will be written according to the writing standard accepted by Angular2.
+* Before each realization of a function, documentation of its operation will be given.
+* Documentation will be written in unclear and / or critical locations in the code.
+* Meaningful names for variables and functions will be given.
+### Reliability
+The information presented to the user and the manager will be updated according to the data in the data server. The data server will be updated as soon as the user has completed updating the information and verified by the system.
+### Convenience
+The user interface will be easy and convenient to use, and explanations of how to use the system will be presented.
+### Performance
+* The response time of the system will be very short for each user action. Even for more complex computational operations.
+* The system will support unlimited number of recipes.
+### Resistance to malfunctions
+*  The system will allow backup of the data stored in the local database, as well as cloud backup.
+*  At the beginning of each function that receives input. The input data it receives will be checked.
 
-### Additional Requirements
 
 ## [User Interface Prototype]
 
 ## [Requirements Table (optional)]
-
+[ng-speech-recognition]: https://www.npmjs.com/package/ng-speech-recognition
 [user stories]: https://github.com/sarabuc/SayCookBook/wiki/User-Stories
 [User Interface Prototype]: https://github.com/sarabuc/SayCookBook/wiki/Prototype
 [Requirements Table (optional)]:https://github.com/sarabuc/SayCookBook/wiki/Requirements-Table
