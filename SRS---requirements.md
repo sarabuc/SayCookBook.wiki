@@ -1,3 +1,12 @@
+#Project name:
+
+SayCookBook - For more information, please visit our homepage in the README file
+
+#Team Members:
+
+You can go to our main wiki page and read more about the team members. [Team Member]
+* [Tamar Efrat]:https://github.com/sarabuc/SayCookBook/wiki/Team
+
 # **Introduction**
 
 **Note: to read in Hebrew in word document, in [this] link.**
@@ -211,6 +220,7 @@ Create Category:
 |13| Choose language | functional |  | 3 |
 |14| Choose voice | functional |  | 2 |
 
+[Team Member]: https://github.com/sarabuc/SayCookBook/wiki/Team
 [ng-speech-recognition]: https://www.npmjs.com/package/ng-speech-recognition
 [user stories]: https://github.com/sarabuc/SayCookBook/wiki/User-Stories
 [User Interface Prototype]: https://github.com/sarabuc/SayCookBook/wiki/Prototype
