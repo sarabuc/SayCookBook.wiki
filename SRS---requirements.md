@@ -99,11 +99,7 @@ And the documents related to the system are: documentation of requirements, proj
 | 7 |  Prerequisites|The cook enters the home page and from there opens the Recipe Finding menu|
 | 8 | Successful termination conditions |Displays the requested recipe |
 | 9 |Termination failure conditions  |Notice that the recipe is not found |
-| 10 |  A major success scenario| 1. The system displays a main screen with catalog and search option
-2. Cooker enters the name of the recipe
-3. The system displays adjustments
-4. The cooker selects a match and a request to display the recipe
-5. The recipe is displayed|
+| 10 |  A major success scenario| 1. The system displays a main screen with catalog and search option 2. Cooker enters the name of the recipe 3. The system displays adjustments 4. The cooker selects a match and a request to display the recipe 5. The recipe is displayed|
 |11|Extensions (Errors)|The system can not find the recipe       
       3A.1. There is an error typing the name of the recipe
       3A.2. There is no such recipe in the database|
