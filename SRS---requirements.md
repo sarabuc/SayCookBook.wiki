@@ -9,7 +9,7 @@ SayCookBook - For more information, please visit our homepage in the README file
 #Team Members:
 
 You can go to our main wiki page and read more about the team members. [Team Member]
-[Tamar Efrat]
+* [Tamar Efrat]
 * [Dvora Arbivo]
 * [Shira Segal]
 * [Rachel Abu]
