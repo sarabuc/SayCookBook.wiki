@@ -104,8 +104,10 @@ And the documents related to the system are: documentation of requirements, proj
 3. The system displays adjustments
 4. The cooker selects a match and a request to display the recipe
 5. The recipe is displayed|
-|11|Extensions (Errors)|The system can not find the recipe|
-|12|||
+|11|Extensions (Errors)|The system can not find the recipe       
+      3A.1. There is an error typing the name of the recipe
+      3A.2. There is no such recipe in the database|
+|12|Alternative scenarios|2 Cooker feeds keywords or category to find recipe.|
 
 
 
@@ -116,11 +118,10 @@ And the documents related to the system are: documentation of requirements, proj
 
 
 
-      3A.1. There is an error typing the name of the recipe
-      3A.2. There is no such recipe in the database
+
      
-Alternative scenarios
-2 Cooker feeds keywords or category to find recipe.
+
+
 ## UC2
 
 # **[User Stories]**
