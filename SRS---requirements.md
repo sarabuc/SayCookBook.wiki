@@ -16,12 +16,7 @@ You can go to our main wiki page and read more about the team members. [Team Mem
 * [Sara Erenraich]
 * [Hodaya Dahary]
 
-[Tamar Efrat] :https://github.com/sarabuc/SayCookBook/wiki/Team
-[Dvora Arbivo] : https://github.com/devorah1/
-[Shira Segal] :https://github.com/shirasegal/
-[Rachel Abu] : https://github.com/racheliabbou
-[Sara Erenraich]: https://github.com/sarabuc/
-[Hodaya Dahary]
+
 # **Introduction**
 
 
@@ -238,3 +233,10 @@ Create Category:
 [user stories]: https://github.com/sarabuc/SayCookBook/wiki/User-Stories
 [User Interface Prototype]: https://github.com/sarabuc/SayCookBook/wiki/Prototype
 [Requirements Table (optional)]:https://github.com/sarabuc/SayCookBook/wiki/Requirements-Table
+
+[Tamar Efrat] :https://github.com/sarabuc/SayCookBook/wiki/Team
+[Dvora Arbivo] : https://github.com/devorah1/
+[Shira Segal] :https://github.com/shirasegal/
+[Rachel Abu] : https://github.com/racheliabbou
+[Sara Erenraich]: https://github.com/sarabuc/
+[Hodaya Dahary]
