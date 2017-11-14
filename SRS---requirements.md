@@ -2,11 +2,11 @@
 
 [this]: https://docs.google.com/document/d/1J5Xu2xmqEnbWAJhnx5rOFG-PGUWBjkoP94ohBFVb0Ww/edit?usp=sharing
 
-#Project name:
+# Project name:
 
 SayCookBook - For more information, please visit our homepage in the README file
 
-#Team Members:
+# Team Members:
 
 You can go to our main wiki page and read more about the team members. [Team Member]
 * [Tamar Efrat]
