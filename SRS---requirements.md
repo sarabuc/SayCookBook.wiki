@@ -237,7 +237,7 @@ Create Category:
 | 3 | The date and place of the meeting |Correspondence via e-mail |
 | 4 |Participants' names|An email that writes to our entire correspondence group|
 
-##[Our correspondence]
+## [Our correspondence]
 
 ### Points raised in the survey
 | # |    |  
