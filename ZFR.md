@@ -1,12 +1,12 @@
 # iter0 zfr
 
-###Iteration 0 - Zero Feature Release
+### Iteration 0 - Zero Feature Release
 
-##Iteration Goals
+## Iteration Goals
 
-##Team Roles
+## Team Roles
 
-##Task Management
+## Task Management
 
 links to issues and  [board] 
 
@@ -14,17 +14,17 @@ Total Estimation
 
 Screen shots
 
-##Documentation
+## Documentation
 
 Relevant docs. diagrams
 
 Meeting Summaries
 
-##Retrospective
+## Retrospective
 
-##Process, Methods & Tools
+## Process, Methods & Tools
 
-##Next Iter1-MVP-XXX Planning
+## Next Iter1-MVP-XXX Planning
 
 ## [labels]
  שרה כתבה את הקובץ היא תעלה אותוביום ראשון
