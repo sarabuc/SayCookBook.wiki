@@ -29,7 +29,7 @@
 #### at the beggining:
 <br>
 <img src="https://github.com/sarabuc/SayCookBook/blob/master/board%20before%20iter1.png"/>
-####  at the end:
+#### at the קמג:
 <br>
 
 ### our application pages <br>
