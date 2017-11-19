@@ -96,7 +96,14 @@ The final release date we estimate by (???????????????)
 ### [SDS-documention]
 ### [ZFR Wiki page]
 
+# Retrospective
 
+## Process, Methods & Tools
+(??????????)
+* Visual Studio Code.
+* MySQL Database.
+* PHP server
+* Angular2 .
 
 ## Meeting Summaries
 we meeted the client, set with her and spoke about our product.
@@ -114,7 +121,7 @@ the prototype was built mainly using the technology that is going to be used in 
 
 
 
-## planning [iteration 1]
+## planning [iteration 1]- MVP
 
 
 
@@ -127,7 +134,7 @@ the prototype was built mainly using the technology that is going to be used in 
 [ZFR Wiki page]: https://github.com/sarabuc/SayCookBook/wiki/ZFR
 [prototype]: https://github.com/sarabuc/SayCookBook/wiki/Prototype
 [milestons]: https://github.com/sarabuc/SayCookBook/milestones
-[iteration 1]: https:
+[iteration 1]: https://github.com/sarabuc/SayCookBook/wiki/iteration1--MVP
 [User Manual]: https://github.com/sarabuc/SayCookBook/wiki/User-manual----Help
 [Developer Manual]: https://github.com/sarabuc/SayCookBook/wiki/development-manual
 [SRS-documention]: https://github.com/sarabuc/SayCookBook/wiki/SRS---requirements
