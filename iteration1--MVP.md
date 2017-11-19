@@ -25,9 +25,10 @@
 ## Results:
 
 ## Main Tasks panel
-#### AT THE BEGGING:<br>
+####  AT THE BEGGING:
+<br>
 <img src="https://github.com/sarabuc/SayCookBook/blob/master/board%20before%20iter1.png"/>
-####AT THE END:<br>
+#### AT THE END:<br>
 
 ### our application pages <br>
 
@@ -35,7 +36,7 @@
 
 (Later on we will merge them all together..)
 
-##Team Cooperation:
+## Team Cooperation:
 
 
 ## Meeting Summary
