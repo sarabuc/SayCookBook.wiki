@@ -54,7 +54,14 @@ All classes will include <br/>
       1. id and version columns.<br/>
       2. Getters, Setters and Cunstructures
 <br/><br/>
-
+Recipe includes many ingredients and instructions.
+<br/>
+It can be connected to many categories.recipe belongs to specific user.
+<br/>
+We added the option off defining hardness level to recipe, amount of portions that the recipe is for, so calculating amounts becomes easy. And also time of preposition, so the cook will now if he has the right time for making selected recipe.
+<br/>
+For religious users we added an option of Kashrus level, defining if it is dairy, fleshek or parev,   
+<br/><br/>
 
 <img src="https://github.com/sarabuc/SayCookBook/blob/master/classDiagram.png">
 
