@@ -29,7 +29,7 @@ present our software defination and create a project page.
 
 
 
-## task managment
+# task managment
 
 ### Iteration 1: classes & DB
 #### 20/11/2017-03/12/2017
@@ -37,16 +37,17 @@ present our software defination and create a project page.
 * building class
 * building database
 * basik queries 
-* basik function:add recipe, delete recipe, update...
-* basik screens
+* Create Recipe list screen
+* Recipe screen - show / create / edit
+* App infrastructure
 
 ### Iteration 2:Audio functionality 
 #### 04/12/2017-17/12/2017
 
 Add the functionality of:
 * הבנת הוראות מהמשתמש
-* השמעת מתכון רציפה 
-* basik search
+* Recipe reading sequence
+* Search by name and category - screen and logic 
 * שליחת מייל לשיתוף מתכון
 
 ### Iteration 3:
