@@ -28,7 +28,7 @@
 ####  AT THE BEGGING:
 <br>
 <img src="https://github.com/sarabuc/SayCookBook/blob/master/board%20before%20iter1.png"/>
-#### AT THE END:<br>
+####  AT THE END:<br>
 
 ### our application pages <br>
 
