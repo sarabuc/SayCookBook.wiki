@@ -109,7 +109,7 @@ We might shear parts of the retro conclusions with the client, or with other tea
 Showing our documentations that explain goles and plans. discussed development priorities. 
 The client liked the prototype, and felt it gave a user friendly solution.
 The client seems satisfied about the application functionality. 
-* Tean neetings will be summerised, and sheared in public doc.
+* Tean neetings will be summerised, and sheared in [google doc].
 
 ## Prototype Summary
 Prototype was disign, giving the look and feel of Say cookBook application.
@@ -118,7 +118,7 @@ in a friendly way and easy to use for any one, including eldelies, chaildren and
 <br/>
 Real screens will be developed in Angular 2 + technology.
 <br/>
-Have a look on Say CookBook [prototype]
+Have a look on Say CookBook [Prototype]
 
 ## Deployment
 [Say-Cook-Book App]
@@ -143,3 +143,4 @@ Source code by [Git]
 [labels]: https://github.com/sarabuc/SayCookBook/labels
 [Git]: https://github.com/tamarefrat/say-cook-book.git
 [User Stories]: https://github.com/sarabuc/SayCookBook/wiki/User-Stories
+[google doc]: https://docs.google.com/document/d/15jQgxap2aW7-xxdKZ9RHL11IEUjlo6qfW0EztCE5-Fc/edit?usp=sharing
