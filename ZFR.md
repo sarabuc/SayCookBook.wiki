@@ -1,4 +1,4 @@
-# Iteration 0 ZFR
+# Iteration 0 - ZFR
 
 At this iteration we would:
 * Define expectations
@@ -83,16 +83,18 @@ The final release date we estimate by 15/01/2017.
 After ending 4 itertions.
 
 ## Documention :
-### [User Manual]
-### [Developer Manual]
-### [SRS-documention]
-### [SDS-documention]
-### [ZFR Wiki page]
+#### [User Manual]
+#### [Developer Manual]
+#### [SRS-documention]
+#### [SDS-documention]
+#### [ZFR Wiki page]
 
-# Retrospective
+## Retrospective
 According Agile methodology, after every iteration - sprint, the team will gather together to a retrospective.
+<br/>
 The retrospective meeting will include the good, bad and action items.
 2 or 3 action items for a retro, and while the next sprint the teem will monitor improvement.
+<br/>
 We might shear parts of the retro conclusions with the client, or with other teams.
 
 ## Process, Methods & Tools
@@ -108,25 +110,17 @@ The client liked the prototype, and felt it gave a user friendly solution.
 The client seems satisfied about the application functionality. 
 * Tean neetings will be summerised, and sheared in public doc.
 
-
-
 ## Prototype Summary(??????)
 we finished the prototype design and made the code(???????????????????????????).
 the prototype was built mainly using the technology that is going to be used in the final product.
 
 
 ## Deployment
-[Say-Cook-Book app]
+[Say-Cook-Book App]
+<br/>
+Source code by [Git] 
 
-
-
-## planning [iteration 1]- MVP
-
-
-
-
-
-
+## Planning [Iteration 1]- MVP
 
 [link]: https:
 [issues]: https://github.com/sarabuc/SayCookBook/issues
@@ -140,8 +134,6 @@ the prototype was built mainly using the technology that is going to be used in 
 [SDS-documention]: https://github.com/sarabuc/SayCookBook/wiki/SDS---Documetns
 [Say-Cook-Book app]: https://say-cook-book.firebaseapp.com/
 [Report a bug]: https://github.com/sarabuc/SayCookBook/issues?q=is%3Aopen+is%3Aissue+label%3Abug
-
-
-
 [board]: https://github.com/sarabuc/SayCookBook/projects/1
 [labels]: https://github.com/sarabuc/SayCookBook/labels
+[Git]: https://github.com/tamarefrat/say-cook-book.git
