@@ -1,82 +1,83 @@
-# iteration 0 ZFR
+# Iteration 0 ZFR
 
 At this iteration we would:
 * Define expectations
 * Define iterations
-* define our goals
-* define our software and it's subsoftware hirarchy
-after defining our expections we would add a readme file to re 
+* Define our goals
+* Define our software and it's subsoftware hirarchy
+After defining our expections we would add a readme file to re 
 present our software defination and create a project page.
 
 
-## iteration goals:
-* divide the development into small tasks
-* make quality development using software engineering tools
-* version control
-* create prototype
-* create schedule tasks
-* user manual
-* developer manual- for new development
-* build skeleton of code
+## Iteration goals:
+* Divide the development into small tasks
+* Make quality development using software engineering tools
+* Version control
+* Create prototype
+* Create schedule tasks
+* User manual
+* Developer manual- for new development
+* Build skeleton of code
 
 
-## team roles
-* organized managment
-* create the product(??)
-* testing
-* produce the prototype
+## Team roles
+* Organized managment
+* Create the product(??)
+* Testing
+* Produce the prototype
 
 
 
 
-# task managment
+# Task managment
 
 ### Iteration 1: Classes, Database and basic screens
-#### 20/11/2017-03/12/2017
+#### 20/11/2017 - 03/12/2017
 
-* building class
-* building database
-* basik queries 
-* Create Recipe list screen
-* Recipe screen - show / create / edit
 * App infrastructure
 * Client scaffolding
+* Building classes
+* Building Database
+* Basik Queries 
+* Create Recipe list screen
+* Recipe screen - show / create / edit
 
-### Iteration 2:Basic functionality
-#### 04/12/2017-17/12/2017
+### Iteration 2: Basic functionality
+#### 04/12/2017 - 17/12/2017
 
 Add the functionality of:
 * Recipe reading sequence
 * Search by name and category - screen and logic 
 * Catgory screen
 * Attach category to recipy
-* Send an email to the user (for sharing a recipe)
+* Send an email to the user (for shearing a recipe)
 
-### Iteration 3:Advanced functionality
+### Iteration 3: Advanced functionality
 #### 18/12/2017-31/12/2017
 
 Add the functionality of:
 * Recipe will be controlled by action words
 * Advance search
 * Shear - select recipe to shear and user that will receive the recipe
-* Current stage (read ingredient or method) screen 
+* Current stage (read ingredient or instruction) screen 
 * Controll Recipe by buttons, Next, Back, Pause. (Server)
 
-### Iteration 4:Finishes and bug handling
+### Iteration 4: Finishes and bug handling
 #### 01/01/2017-14/01/2017
 
 Add the functionality of:
 * Add favorite option
-* User Interface Finish
-* bug handling
 * Search by favorite
+* User Interface Cosmetics
+* Bug handling
 * Get sheard recipe - pop up to approve or reject
 * Language support (optional)
 
 
 
 ### Total Estimation
-The final release date we estimate by (???????????????)
+The final release date we estimate by 15/01/2017.
+After ending 4 itertions.
 
 
 ### Other Links:
@@ -98,17 +99,18 @@ The final release date we estimate by (???????????????)
 
 # Retrospective
 
+
 ## Process, Methods & Tools
 (??????????)
-* Visual Studio Code.
 * MySQL Database.
 * PHP server
 * Angular2 .
 
 ## Meeting Summaries
-we meeted the client, set with her and spoke about our product.
-the client liked the prototype.
-the client seems satisfied about the application  functionality. 
+We meat the client, set with her and spoke about our product.
+Showing our documentations that explain goles and plans. discussed development priorities. 
+The client liked the prototype, and felt it gave a user friendly solution.
+The client seems satisfied about the application functionality. 
 
 
 ## Prototype Summary(??????)
