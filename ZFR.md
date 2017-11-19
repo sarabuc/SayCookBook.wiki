@@ -31,7 +31,7 @@ present our software defination and create a project page.
 
 # task managment
 
-### Iteration 1: classes & DB
+### Iteration 1: Classes, Database and basic screens
 #### 20/11/2017-03/12/2017
 
 * building class
@@ -40,32 +40,38 @@ present our software defination and create a project page.
 * Create Recipe list screen
 * Recipe screen - show / create / edit
 * App infrastructure
+* Client scaffolding
 
-### Iteration 2:Audio functionality 
+### Iteration 2:Basic functionality
 #### 04/12/2017-17/12/2017
 
 Add the functionality of:
-* הבנת הוראות מהמשתמש
 * Recipe reading sequence
 * Search by name and category - screen and logic 
-* שליחת מייל לשיתוף מתכון
+* Catgory screen
+* Attach category to recipy
+* Send an email to the user (for sharing a recipe)
 
-### Iteration 3:
+### Iteration 3:Advanced functionality
 #### 18/12/2017-31/12/2017
 
 Add the functionality of:
-* השמעת מתכון לפי הוראת משתמש
-* חיפוש מתקדם לפי קטגוריות 
-* חיפוש מתקדם לפי מילות מפתח
-* שיתוף מתכון למשתמש אחר (ע"י העתקה למסד הנתונים)
+* Recipe will be controlled by action words
+* Advance search
+* Shear - select recipe to shear and user that will receive the recipe
+* Current stage (read ingredient or method) screen 
+* Controll Recipe by buttons, Next, Back, Pause. (Server)
 
-### Iteration 4:
+### Iteration 4:Finishes and bug handling
 #### 01/01/2017-14/01/2017
 
 Add the functionality of:
-* ממשק משתמש)CSS(
-* טיפול בבאגים ובעיות
-* תמיכה בשפות (אופציונלי)
+* Add favorite option
+* User Interface Finish
+* bug handling
+* Search by favorite
+* Get sheard recipe - pop up to approve or reject
+* Language support (optional)
 
 
 
