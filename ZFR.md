@@ -33,7 +33,6 @@ present our software defination and create a project page.
 * [Board]
 * [Milestons]
 * [Report a bug]
-* [Prototype]
 
 ## Iterations Plan
 ### Iteration 1: Classes, Database and basic screens
@@ -82,6 +81,8 @@ Add the functionality of:
 The final release date we estimate by 15/01/2017.
 After ending 4 itertions.
 
+See more by Say CookBook [User Stories]
+
 ## Documention :
 #### [User Manual]
 #### [Developer Manual]
@@ -110,10 +111,14 @@ The client liked the prototype, and felt it gave a user friendly solution.
 The client seems satisfied about the application functionality. 
 * Tean neetings will be summerised, and sheared in public doc.
 
-## Prototype Summary(??????)
-we finished the prototype design and made the code(???????????????????????????).
-the prototype was built mainly using the technology that is going to be used in the final product.
-
+## Prototype Summary
+Prototype was disign, giving the look and feel of Say cookBook application.
+The prototype includes main screens. the different options that the app gives the user.
+in a friendly way and easy to use for any one, including eldelies, chaildren and any one who is not a prefetional computer user.
+<br/>
+Real screens will be developed in Angular 2 + technology.
+<br/>
+Have a look on Say CookBook [prototype]
 
 ## Deployment
 [Say-Cook-Book App]
@@ -137,3 +142,4 @@ Source code by [Git]
 [board]: https://github.com/sarabuc/SayCookBook/projects/1
 [labels]: https://github.com/sarabuc/SayCookBook/labels
 [Git]: https://github.com/tamarefrat/say-cook-book.git
+[User Stories]: https://github.com/sarabuc/SayCookBook/wiki/User-Stories
