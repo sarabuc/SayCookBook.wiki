@@ -27,10 +27,15 @@ present our software defination and create a project page.
 * Produce the prototype
 
 
-
-
 # Task managment
 
+* [Issues] 
+* [Board]
+* [Milestons]
+* [Report a bug]
+* [Prototype]
+
+## Iterations Plan
 ### Iteration 1: Classes, Database and basic screens
 #### 20/11/2017 - 03/12/2017
 
@@ -73,22 +78,9 @@ Add the functionality of:
 * Get sheard recipe - pop up to approve or reject
 * Language support (optional)
 
-
-
 ### Total Estimation
 The final release date we estimate by 15/01/2017.
 After ending 4 itertions.
-
-
-### Other Links:
-* [issues] 
-* [board]
-* [milestons]
-* [prototype]
-
-
-
-
 
 ## Documention :
 ### [User Manual]
@@ -98,7 +90,10 @@ After ending 4 itertions.
 ### [ZFR Wiki page]
 
 # Retrospective
-
+According Agile methodology, after every iteration - sprint, the team will gather together to a retrospective.
+The retrospective meeting will include the good, bad and action items.
+2 or 3 action items for a retro, and while the next sprint the teem will monitor improvement.
+We might shear parts of the retro conclusions with the client, or with other teams.
 
 ## Process, Methods & Tools
 (??????????)
@@ -107,10 +102,12 @@ After ending 4 itertions.
 * Angular2 .
 
 ## Meeting Summaries
-We meat the client, set with her and spoke about our product.
+* We meat the client, set with her and spoke about our product.
 Showing our documentations that explain goles and plans. discussed development priorities. 
 The client liked the prototype, and felt it gave a user friendly solution.
 The client seems satisfied about the application functionality. 
+* Tean neetings will be summerised, and sheared in public doc.
+
 
 
 ## Prototype Summary(??????)
@@ -142,6 +139,7 @@ the prototype was built mainly using the technology that is going to be used in 
 [SRS-documention]: https://github.com/sarabuc/SayCookBook/wiki/SRS---requirements
 [SDS-documention]: https://github.com/sarabuc/SayCookBook/wiki/SDS---Documetns
 [Say-Cook-Book app]: https://say-cook-book.firebaseapp.com/
+[Report a bug]: https://github.com/sarabuc/SayCookBook/issues?q=is%3Aopen+is%3Aissue+label%3Abug
 
 
 
