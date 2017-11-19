@@ -1,10 +1,10 @@
-# iteration 1- Minimum Viable Product
-# Classes, Database and Basik Screens
+# Ieration 1- Minimum Viable Product
+# Classes, Database and Basic Screens
 
 
 
 ## Iteration Goals
-* building class and database
+* Building class and database
 * Create Recipe list screen
 * Recipe screen - show / create / edit
 * App infrastructure
@@ -12,15 +12,9 @@
 
 ## Roles
 
-
-
 ## Issue Management
 [Our Issues](https://github.com/sarabuc/SayCookBook/milestone/1)
 ## Tests
-
-
-
-
 
 
 ## Results:
@@ -33,8 +27,6 @@
 <br>
 
 ### our application pages <br>
-
-
 
 (Later on we will merge them all together..)
 
