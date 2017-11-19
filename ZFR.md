@@ -125,17 +125,16 @@ here is the app [link]
 
 
 [link]: https:
-[issues]: https:
-[board]: https:
-[ZFR Wiki page]: https:
-[prototype]: https:
-[milestons]: https:
+[issues]: https://github.com/sarabuc/SayCookBook/issues
+[ZFR Wiki page]: https://github.com/sarabuc/SayCookBook/wiki/ZFR
+[prototype]: https://github.com/sarabuc/SayCookBook/wiki/Prototype
+[milestons]: https://github.com/sarabuc/SayCookBook/milestones
 [iteration 1]: https:
-[User Manual]: https:
-[Developer Manual]: https
-[SRS-documention]: https:
-[SDS-documention]: https:
-[Say-Cook-Book app]: https:
+[User Manual]: https://github.com/sarabuc/SayCookBook/wiki/User-manual----Help
+[Developer Manual]: https://github.com/sarabuc/SayCookBook/wiki/development-manual
+[SRS-documention]: https://github.com/sarabuc/SayCookBook/wiki/SRS---requirements
+[SDS-documention]: https://github.com/sarabuc/SayCookBook/wiki/SDS---Documetns
+[Say-Cook-Book app]: https://say-cook-book.firebaseapp.com/
 
 
 
