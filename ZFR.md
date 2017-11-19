@@ -107,7 +107,6 @@ the client seems satisfied about the application  functionality.
 ## Prototype Summary(??????)
 we finished the prototype design and made the code(???????????????????????????).
 the prototype was built mainly using the technology that is going to be used in the final product.
-here is the app [link]
 
 
 ## Deployment
@@ -119,7 +118,6 @@ here is the app [link]
 
 
 
-//* open new projerct  on Angular2, and share with all the team members.
 
 
 
