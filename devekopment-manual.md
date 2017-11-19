@@ -3,7 +3,7 @@
 ## Get Access To The Code
 To access the code send an email to (???????????????????) with an explenation why do you need the code ,and how would yiu help the application to iprove.
 
-#Documentaion
+# Documentaion
 * If a bug was discovered please report it to us: open a bug issue or massege us in gitter chat (link in the main README) and we will take care of it.
 * We use MySql service database(?????????)
 * We are using github for version control(doing the best we canto keep it up to date).
@@ -18,8 +18,8 @@ To access the code send an email to (???????????????????) with an explenation wh
 * [Product open issues]
 * [Project Board link]
 
-##Copy Right
-####Copyright 2017 by [JCE] - Jerusalem College Of Engineering
+## Copy Right
+#### Copyright 2017 by [JCE] - Jerusalem College Of Engineering
 There is no copy, duplicate, or speading the code without promotion of any kind.
 for more detail about usung our app, please visit the application [README]
 
