@@ -98,13 +98,12 @@ The retrospective meeting will include the good, bad and action items.
 We might shear parts of the retro conclusions with the client, or with other teams.
 
 ## Process, Methods & Tools
-(??????????)
-* MySQL Database.
-* PHP server
-* Angular2 .
+* Firebase Database
+* node.js server
+* Angular2 
 
 ## Meeting Summaries
-* We meat the client, set with her and spoke about our product.
+* We met the client, set with her and spoke about our product.
 Showing our documentations that explain goles and plans. discussed development priorities. 
 The client liked the prototype, and felt it gave a user friendly solution.
 The client seems satisfied about the application functionality. 
