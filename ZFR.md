@@ -98,9 +98,8 @@ The retrospective meeting will include the good, bad and action items.
 We might shear parts of the retro conclusions with the client, or with other teams.
 
 ## Process, Methods & Tools
-(??????????)
-* MySQL Database.
-* PHP server
+* Firebase Database.
+* node.js server
 * Angular2 .
 
 ## Meeting Summaries
