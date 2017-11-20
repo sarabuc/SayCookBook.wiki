@@ -1,7 +1,7 @@
 # Development Manual
 
 ## Get Access To The Code
-To access the code send an email to (???????????????????) with an explenation why do you need the code, and how would yiu help the application to iprove.
+To access the code send an email to group with an explanation why do you need the code, and how would you help the application to improve.
 
 # Documentaion
 * If a bug was discovered please [report] us by opening a bug issue, or massege us in gitter chat (link in the main README) and we will take care of it.
