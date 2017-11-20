@@ -54,7 +54,7 @@ Add the functionality of:
 * Search by name and category - screen and logic 
 * Catgory screen
 * Attach category to recipy
-* Send an email to the user (for shearing a recipe)
+
 
 ### Iteration 3: Advanced functionality
 #### 18/12/2017-31/12/2017
@@ -63,6 +63,7 @@ Add the functionality of:
 * Recipe will be controlled by action words
 * Advance search
 * Share - select recipe to share and user that will receive the recipe
+* Send an email to the user (for shearing a recipe)
 * Current stage (read ingredient or instruction) screen 
 * Controll Recipe by buttons, Next, Back, Pause. (Server)
 
