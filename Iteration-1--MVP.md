@@ -22,7 +22,7 @@
 ## Main Tasks panel
 #### at the beggining:
 <br>
-<img src="https://github.com/sarabuc/SayCookBook/blob/master/board%20before%20iter1.png"/>
+<img src="https://github.com/sarabuc/SayCookBook/blob/master/board_0.PNG"/>
 #### at the end:
 <br>
 
