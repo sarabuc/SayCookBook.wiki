@@ -5,9 +5,9 @@ To access the code send an email to group with an explanation why do you need th
 
 # Documentaion
 * If a bug was discovered please [report] us by opening a bug issue, or massege us in gitter chat (link in the main README) and we will take care of it.
-* We use MySql service database.
-* We are using git via github for version control.
-* Build Notes: written in (?????????????). we use (??????????) as our IDE. Debug Version:need (??????????).
+* We use firebase database.
+* We are using git via GitHub for version control.
+* Build Notes: written in wiki page.
 * Test- we will build set of tests and keep them running during development to insure correct functionality.
 * After every iteration we will have a relase when the last one will be presented to the client for feedback and finalchanged (no difference between release and debug version).
 * Put attention - The application will not work without internet conection.
