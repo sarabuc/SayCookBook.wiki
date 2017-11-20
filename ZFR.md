@@ -62,7 +62,7 @@ Add the functionality of:
 Add the functionality of:
 * Recipe will be controlled by action words
 * Advance search
-* Shear - select recipe to shear and user that will receive the recipe
+* Share - select recipe to share and user that will receive the recipe
 * Current stage (read ingredient or instruction) screen 
 * Controll Recipe by buttons, Next, Back, Pause. (Server)
 
@@ -73,7 +73,7 @@ Add the functionality of:
 * Add favorite option
 * Search by favorite
 * User Interface Cosmetics
-* Get sheard recipe - pop up to approve or reject
+* Get shared recipe - pop up to approve or reject
 * Language support (optional)
 
 ### Total Estimation
