@@ -98,8 +98,9 @@ The retrospective meeting will include the good, bad and action items.
 We might shear parts of the retro conclusions with the client, or with other teams.
 
 ## Process, Methods & Tools
-* Firebase Database.
-* node.js server
+(??????????)
+* MySQL Database.
+* PHP server
 * Angular2 .
 
 ## Meeting Summaries
@@ -130,7 +131,7 @@ Source code by [Git]
 [ZFR Wiki page]: https://github.com/sarabuc/SayCookBook/wiki/ZFR
 [prototype]: https://github.com/sarabuc/SayCookBook/wiki/Prototype
 [milestons]: https://github.com/sarabuc/SayCookBook/milestones
-[iteration 1]: https://github.com/sarabuc/SayCookBook/wiki/iteration1--MVP
+[iteration 1]: https://github.com/sarabuc/SayCookBook/wiki/Iteration-1--MVP
 [User Manual]: https://github.com/sarabuc/SayCookBook/wiki/User-manual----Help
 [Developer Manual]: https://github.com/sarabuc/SayCookBook/wiki/development-manual
 [SRS-documention]: https://github.com/sarabuc/SayCookBook/wiki/SRS---requirements
