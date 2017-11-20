@@ -107,7 +107,7 @@ We might shear parts of the retro conclusions with the client, or with other tea
 Showing our documentations that explain goles and plans. discussed development priorities. 
 The client liked the prototype, and felt it gave a user friendly solution.
 The client seems satisfied about the application functionality. 
-* Tean neetings will be summerised, and sheared in [google doc].
+* Team meetings will be summarized, and shared in [google doc].
 
 ## Prototype Summary
 Prototype was disign, giving the look and feel of Say cookBook application.
