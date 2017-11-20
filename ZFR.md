@@ -66,7 +66,7 @@ Add the functionality of:
 * Current stage (read ingredient or instruction) screen 
 * Controll Recipe by buttons, Next, Back, Pause. (Server)
 
-### Iteration 4: Finishes and bug handling
+### Iteration 4: Finishes and Optional features
 #### 01/01/2017-14/01/2017
 
 Add the functionality of:
