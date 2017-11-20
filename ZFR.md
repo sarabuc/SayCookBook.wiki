@@ -73,7 +73,6 @@ Add the functionality of:
 * Add favorite option
 * Search by favorite
 * User Interface Cosmetics
-* Bug handling
 * Get sheard recipe - pop up to approve or reject
 * Language support (optional)
 
