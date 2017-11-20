@@ -22,7 +22,7 @@ present our software defination and create a project page.
 
 ## Team roles
 * Organized managment
-* Create the product(??)
+* Develop application
 * Testing
 * Produce the prototype
 
