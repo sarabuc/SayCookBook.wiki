@@ -31,7 +31,7 @@
 [Say-Cook-Book app]
 
 ## Team Cooperation:
-Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time
+Each member of our team  has a task in this iteration, so that the tasks are properly distributed and we hope finish the iteration in the minimum time
 
 ## Meeting Summary
 
