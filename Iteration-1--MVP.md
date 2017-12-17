@@ -4,17 +4,21 @@
 
 
 ## Iteration Goals
-* Building class and database
+* Building classes and database
 * Create Recipe list screen
 * Recipe screen - show / create / edit
 * App infrastructure
 * Client scaffolding
 
 ## Roles
+* tamar-create the  "look for a recipe" page
+* racheli-create the ingredients page,instructions page
+* hodaya-create the log in page
+* shira-create the logo for all the pages- top  and bottom
 
 ## Issue Management
 [Our Issues](https://github.com/sarabuc/SayCookBook/milestone/1)
-## Tests
+## Tests:
 
 
 ## Results:
@@ -31,7 +35,7 @@
 [Say-Cook-Book app]
 
 ## Team Cooperation:
-Each member of our team  has a task in this iteration, so that the tasks are properly distributed and we hope finish the iteration in the minimum time
+Each member of our team  has a task in this iteration, so that the tasks are properly distributed and we hope finish the iteration in minimum time
 
 ## Meeting Summary
 
