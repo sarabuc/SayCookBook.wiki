@@ -9,10 +9,11 @@
 * Client scaffolding
 
 ## Roles
-* tamar-create the  "look for a recipe" page
-* racheli-create the "ingredients" page, "instructions" page
-* hodaya-create the "log in" page
-* shira-create the logo for all the pages- top  and bottom
+* tamar-create recipe list screen
+* racheli-create the ingredients screen
+* sara-recipe screen-show/create/edit
+* shira-app infrastructure
+* devora-classes and DB structure,app infrastructure
 
 ## Issue Management
 [Our Issues](https://github.com/sarabuc/SayCookBook/milestone/1)
@@ -20,8 +21,7 @@ velocity:
 Tracking for first time experience.
 
 # Strengths in this iteration:
-
-The division of tasks for each member of the group, and the provision of dead time to the end of the assignment, proved to be more efficient.
+ division the tasks for each member of the group, , proved to be more effective.
 
 Inertia weaknesses:
 
