@@ -1,8 +1,6 @@
 # Ieration 1- Minimum Viable Product
 # Classes, Database and Basic Screens
 
-
-
 ## Iteration Goals
 * Building classes and database
 * Create Recipe list screen
@@ -27,9 +25,8 @@ The division of tasks for each member of the group, and the provision of dead ti
 
 Inertia weaknesses:
 
-Failured by finish the pages of our project becouse some of justified reasons like one of our member Gave birth to a boy. Product Status : We have general page for the LOGIN,"look for" page
+Failured by finish the pages of our project becouse some of justified reasons like one of our member Gave birth to a boy. Product Status : We have general page for the LOGIN,"look for" page,
 
-Regulatory Compliance:
 
 Failure to meet the requirements to the end, there was a plan to connect all the pages but we got stuck in the connection, There is a risk of non-compliance, so from now on we will work in a more massive format until we achieve the desired results.
 
