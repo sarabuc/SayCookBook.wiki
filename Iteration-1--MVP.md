@@ -11,28 +11,23 @@
 ## Roles
 * tamar-create recipe list screen
 * racheli-create the ingredients screen
-* sara-recipe screen-show/create/edit
-* shira-app infrastructure
-* devora-classes and DB structure,app infrastructure
+* sara-create recipe screen-show/create/edit
+* shira-app infrastructure,client scffolding,login page
+* devora-classes and DB structure,app infrastructure,login page
 
 ## Issue Management
 [Our Issues](https://github.com/sarabuc/SayCookBook/milestone/1)
 velocity:
 Tracking for first time experience.
 
-# Strengths in this iteration:
+##  Strengths in this iteration:
  division the tasks for each member of the group, , proved to be more effective.
-
+if the task is comlex to be done- we will do it in a couple.
 Inertia weaknesses:
-
-Failured by finish the pages of our project becouse some of justified reasons like one of our member Gave birth to a boy. Product Status : We have general page for the LOGIN,"look for" page,
-
-
-Failure to meet the requirements to the end, there was a plan to connect all the pages but we got stuck in the connection, There is a risk of non-compliance, so from now on we will work in a more massive format until we achieve the desired results.
+Failured by finish the pages of our project becouse some of justified reasons like one of our member Gave birth to a boy. 
 
 Working as a team:
-
-Until the last round we worked as a team very effectively, each team member contributed his best, when the team was in full coordination and meeting at least twice a week, during this round we stopped working together due to staff unavailability, Until we reached the understanding that the tasks need to be divided in a different way that has been discovered to be more efficient, we will divide the work at the beginning of each iteration into sub-tasks, where each team member must complete the task given to him until a specified date.
+we devide the tasks and every member of us works on her part,after finishing we merge our works.
 
 Lessons from the lecture or practice: The materials of the lecture and the practice greatly helped us in this round especially the practice: Construction of a router for the project. Opening Mail and FireBase Group and uploading images to FireBase.
 ## Tests:
