@@ -31,11 +31,12 @@ we devide the tasks and every member of us works on her part,after finishing we 
 if someone needs help she asks from others to help her.
 every week we trying to devide the tasks after the lesson, if we didn't succeed to hold this meeting we make a conference Call and then divide the tasks.
 
-### Lessons from the lecture or practice: The materials of the lecture and the practice helped us lots in this round 
+### Lessons from the lecture or practice:
+ The materials of the lecture and the practice helped us lots in this round 
 from the practice we learn :how to create array of components,Construction of a router for the project. Opening Mail and FireBase Group- we can say that the practice lesson contributed a great deal.
 
 ## Tests:
-
+![](Say CookBook logo)
 
 ## Results:
 
