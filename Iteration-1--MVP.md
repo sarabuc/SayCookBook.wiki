@@ -44,7 +44,7 @@ from the practice we learn :how to create array of components,Construction of a 
 ## Main Tasks panel
 #### at the beggining:
 <br>
-<img src="https://github.com/sarabuc/SayCookBook/blob/master/board_0.PNG"/>
+<img src="https://github.com/SayCookBook/Say CookBook logo.png"/>
 #### at the end:
 <br>
 
