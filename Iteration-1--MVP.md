@@ -1,4 +1,4 @@
-# Ieration 1- Minimum Viable Product
+**# Ieration 1**- Minimum Viable Product
 # Classes, Database and Basic Screens
 
 ## Iteration Goals
@@ -20,16 +20,20 @@
 velocity:
 Tracking for first time experience.
 
-##  Strengths in this iteration:
+### Strengths in this iteration:
  division the tasks for each member of the group, , proved to be more effective.
 if the task is comlex to be done- we will do it in a couple.
-Inertia weaknesses:
-Failured by finish the pages of our project becouse some of justified reasons like one of our member Gave birth to a boy. 
+### Inertia weaknesses:
+Failured by finish the pages of our project becouse some of justified reasons like one of our member Gave birth to a boy,the computers in Tmura does not work well. 
 
 Working as a team:
 we devide the tasks and every member of us works on her part,after finishing we merge our works.
+if someone needs help she asks from others to help her.
+every week we trying to devide the tasks after the lesson, if we didn't succeed to hold this meeting we make a conference Call and then divide the tasks.
 
-Lessons from the lecture or practice: The materials of the lecture and the practice greatly helped us in this round especially the practice: Construction of a router for the project. Opening Mail and FireBase Group and uploading images to FireBase.
+Lessons from the lecture or practice: The materials of the lecture and the practice helped us lots in this round 
+from the practice we learn :how to create array of components,Construction of a router for the project. Opening Mail and FireBase Group- we can say that the practice lesson contributed a great deal.
+
 ## Tests:
 
 
@@ -47,7 +51,7 @@ Lessons from the lecture or practice: The materials of the lecture and the pract
 [Say-Cook-Book app]
 
 ## Team Cooperation:
-Each member of our team  has a task in this iteration, so that the tasks are properly distributed and we hope finish the iteration in minimum time
+Each member of our team  has a task in this iteration, so that the tasks are properly distributed and we hope finish the iteration in minimum time.
 
 ## Meeting Summary
 
