@@ -35,8 +35,9 @@ every week we trying to devide the tasks after the lesson, if we didn't succeed 
  The materials of the lecture and the practice helped us lots in this round 
 from the practice we learn :how to create array of components,Construction of a router for the project. Opening Mail and FireBase Group- we can say that the practice lesson contributed a great deal.
 
-## Tests:
-![](Say CookBook logo)
+## screen shots:
+<img src="SayCookBook/image (1).png">
+
 
 ## Results:
 
