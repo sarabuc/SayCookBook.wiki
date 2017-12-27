@@ -1,4 +1,4 @@
-![](SayCookBook/image (2).png)![logo](SayCookBook/image (1).png)**# Ieration 1**- Minimum Viable Product
+# Ieration 1**- Minimum Viable Product
 # Classes, Database and Basic Screens
 
 ## Iteration Goals
@@ -37,9 +37,8 @@ from the practice we learn :how to create array of components,Construction of a 
 
 ## screen shots:
 <img src="https://github.com/SayCookBook/image (1).png"/>
-![](SayCookBook/image (2).png)
-`![](SayCookBook/image (3).png)`
-## Results:
+<br>([logo](https://github.com/sarabuc/SayCookBook/image (2).png)<br>
+<br>![](SayCookBook/image (3).png)<br>
 
 ## Main Tasks panel
 #### at the beggining:
@@ -55,8 +54,9 @@ from the practice we learn :how to create array of components,Construction of a 
 ## Team Cooperation:
 Each member of our team  has a task in this iteration, so that the tasks are properly distributed and we hope finish the iteration in minimum time.
 
-## Meeting Summary
-
+### Meeting Summary
+we did the meeting summary by conference call:every member of our group told what she did and what she didn't,we  set goals for every one what she needs to do.
+we devided the tasks according to the  difficulty level-if the task is difficult two members wiil do it together.
 
 ## Next Iteration
-[Say-Cook-Book app]: https://say-cook-book.firebaseapp.com/
+[Iteration-2]: https://say-cook-book.firebaseapp.com/
