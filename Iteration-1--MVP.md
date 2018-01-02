@@ -36,7 +36,7 @@ every week we trying to devide the tasks after the lesson, if we didn't succeed 
 from the practice we learn :how to create array of components,Construction of a router for the project. Opening Mail and FireBase Group- we can say that the practice lesson contributed a great deal.
 
 ## screen shots:
-<img src="https://github.com/SayCookBook/image (1).png"/>
+image::https://github.com/sarabuc/SayCookBook/blob/master/(1)..png[לוח משימות בסיום הסבב]image />
 <br>([logo](https://github.com/sarabuc/SayCookBook/image (2).png)<br>
 <br>![](SayCookBook/image (3).png)<br>
 
