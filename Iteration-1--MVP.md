@@ -1,4 +1,4 @@
-# Ieration 1**- Minimum Viable Product
+# Ieration 1- Minimum Viable Product
 # Classes, Database and Basic Screens
 
 ## Iteration Goals
@@ -59,10 +59,11 @@ Create Category:
 <br>
 <img src="https://github.com/SayCookBook/Say CookBook logo.png"/>
 ### at the end:
-<br>
-![Create Category](https://github.com/sarabuc/SayCookBook/blob/master/SayCookBook/iteration1-end%50.png)
-### our application pages <br>
 
+<br>
+![Create Category](https://github.com/sarabuc/SayCookBook/blob/master/iteration1-end.png)
+### our application pages <br>
+![end](https://github.com/sarabuc/SayCookBook/blob/master/iteration1-end.png)
 [Say-Cook-Book app]
 
 ## Team Cooperation:
