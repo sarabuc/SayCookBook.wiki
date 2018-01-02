@@ -60,7 +60,7 @@ Create Category:
 <img src="https://github.com/SayCookBook/Say CookBook logo.png"/>
 ### at the end:
 <br>
-![Create Category](https://github.com/sarabuc/SayCookBook/blob/master/SayCookBook/iteration1-end.png)
+![Create Category](https://github.com/sarabuc/SayCookBook/blob/master/SayCookBook/iteration1-end%50.png)
 ### our application pages <br>
 
 [Say-Cook-Book app]
