@@ -74,4 +74,5 @@ we did the meeting summary by conference call:every member of our group told wha
 we devided the tasks according to the  difficulty level-if the task is difficult two members wiil do it together.
 
 ## Next Iteration
-[https://github.com/sarabuc/SayCookBook/iteration2](to the next iteration)
+[https://github.com/sarabuc/SayCookBook/Wiki/
+iteration2](to the next iteration)
