@@ -66,8 +66,7 @@ Create Category:
 
 <br>
 
-[Say-Cook-Book app]
-![url-app](https://say-cook-book-group.firebaseapp.com/)
+[Say-Cook-Book app](https://say-cook-book-group.firebaseapp.com/)
 
 ## Team Cooperation:
 Part members of our team  has a task in this iteration, so that the tasks are properly distributed and we hope finish the iteration in minimum time.
