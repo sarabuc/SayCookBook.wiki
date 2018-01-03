@@ -64,19 +64,17 @@ Create Category:
 ### at the end:
 ![after itr1](https://github.com/sarabuc/SayCookBook/blob/master/iteration1-end.png)
 
-
 <br>
-![Create Category](https://github.com/sarabuc/SayCookBook/blob/master/iteration1-end.png)
-### our application pages <br>
-![end](https://github.com/sarabuc/SayCookBook/blob/master/iteration1-end.png)
+
 [Say-Cook-Book app]
+![url-app](https://say-cook-book-group.firebaseapp.com/)
 
 ## Team Cooperation:
-Each member of our team  has a task in this iteration, so that the tasks are properly distributed and we hope finish the iteration in minimum time.
+Part members of our team  has a task in this iteration, so that the tasks are properly distributed and we hope finish the iteration in minimum time.
 
 ### Meeting Summary
-we did the meeting summary by conference call:every member of our group told what she did and what she didn't,we  set goals for every one what she needs to do.
-we devided the tasks according to the  difficulty level-if the task is difficult two members wiil do it together.
+we did the meeting summary by conference call:every member of our group told what she did and what she didn't,we set goals for every one what she needs to do.
+we devided the tasks according to the difficulty level-if the task is difficult two members will do it together.
 
 ## Next Iteration
 [https://github.com/sarabuc/SayCookBook/wiki/iteration-2](to the next iteration)
