@@ -75,6 +75,7 @@ Part members of our team  has a task in this iteration, so that the tasks are pr
 we did the meeting summary by conference call:every member of our group told what she did and what she didn't,we set goals for every one what she needs to do.
 we devided the tasks according to the difficulty level-if the task is difficult two members will do it together.
 Login page task - doesn't done, we waiting to learn by parasitic in next lessons.  
+Routeing task - not completed because we need to wait for create and deploy more components. 
 
 ## Next Iteration
 [to the next iteration](https://github.com/sarabuc/SayCookBook/wiki/iter-2)
