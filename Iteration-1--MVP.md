@@ -12,7 +12,7 @@
 * tamar-create recipe list screen
 * racheli-create the ingredients screen
 * sara-create recipe screen-show/create/edit
-* shira-app infrastructure,client scffolding,login page
+* shira-app infrastructure,client scffolding, login page
 * devora-classes and DB structure,app infrastructure,login page
 
 ## Issue Management
@@ -22,18 +22,20 @@ Tracking for first time experience.
 
 ### Strengths in this iteration:
  division the tasks for each member of the group, , proved to be more effective.
-if the task is comlex to be done- we will do it in a couple.
+if the task is complex to be done- we will do it in a couple.
 ### Inertia weaknesses:
-Failured by finish the pages of our project becouse some of justified reasons like one of our member Gave birth to a boy,the computers in Tmura does not work well. 
+Failured by finish the tasks because some of justified reasons like one of our member Gave birth to a boy,the computers in Tmura does not work well, and Staff member not work (until now!). 
 
 Working as a team:
-we devide the tasks and every member of us works on her part,after finishing we merge our works.
+we divide the tasks and every member of us works on her part,after finishing we merge our works.
 if someone needs help she asks from others to help her.
-every week we trying to devide the tasks after the lesson, if we didn't succeed to hold this meeting we make a conference Call and then divide the tasks.
+every week we trying to divide the tasks after the lesson, if we didn't succeed to hold this meeting we make a conference Call and then divide the tasks.
+Notice - we replace our DB from first thought that was sql, to firebase DB.
+because a lot of reason - ex: angular support good with firestore-firebase. etc.
 
 ### Lessons from the lecture or practice:
- The materials of the lecture and the practice helped us lots in this round 
-from the practice we learn :how to create array of components,Construction of a router for the project. Opening Mail and FireBase Group- we can say that the practice lesson contributed a great deal.
+The materials of the lecture and the practice helped us lots in this round 
+from the practice we learn :how to create array of components, Construction of a router for the project. Opening Mail and FireBase Group- we can say that the practice lesson contributed a great deal.
 
 ## screen shots:
 ![firstPage](https://github.com/sarabuc/SayCookBook/blob/master/image%20(2).png)
