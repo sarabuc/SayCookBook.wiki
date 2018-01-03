@@ -60,8 +60,10 @@ Create Category:
 #### at the beggining:
 ![before itr1](https://github.com/sarabuc/SayCookBook/blob/master/board%20before%20iter1.png)
 <br>
-![after itr1](https://github.com/sarabuc/SayCookBook/blob/master/iteration1-end.png)
+<br>
 ### at the end:
+![after itr1](https://github.com/sarabuc/SayCookBook/blob/master/iteration1-end.png)
+
 
 <br>
 ![Create Category](https://github.com/sarabuc/SayCookBook/blob/master/iteration1-end.png)
