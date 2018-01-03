@@ -58,8 +58,9 @@ Create Category:
 
 ## Main Tasks panel
 #### at the beggining:
+![before itr1](https://github.com/sarabuc/SayCookBook/board before iter1.png)
 <br>
-<img src="https://github.com/SayCookBook/Say CookBook logo.png"/>
+
 ### at the end:
 
 <br>
