@@ -23,43 +23,43 @@ Working in pairs is effective. There was a significant relative progress and the
 Vulnerabilities in this iteration:
 When defining tasks for the future, there is a need for a more precise and detailed definition of the staff's demands and expectations from this task in order to avoid misunderstandings.
 
-ime estimation needs additional calculation.
+Time estimation needs additional calculation.
 
-מצב נוכחי של המוצר:
-המוצר מכיל מבנה בסיסי מחובר היטב.
+Current status of the product:
+The product contains a well-connected basic structure,Which includes:
+- preparation for dynamic presentation by users.
 
-הכולל הכנה להצגה דינמית עפ"י המשתמשים.
+- The automation page is ready and working as required.
 
-עמוד האוטנטיקציה מוכן ועובד כנדרש.
+- Database access functionality for reading and writing data has been added to the code.
 
-פונקציונליות של גישות למסד הנתונים לצורך קריאה וכתיבה של נתונים נוספה לקוד.
+Code is efficient by using new tools of ANGULAR2
 
-קוד יעיל ע"י שימוש בכלים חדשים של ANGULAR2
+The code is high quality.
 
-הקוד איכותי.
+Regulatory Compliance:
+(70%) Product status must be updated with all team members.
 
-עמידה בדרישות:(70%) יש לעדכן מצב מוצר אצל כל חברי הצוות.
+Teamwork:
+Working in pairs proved effective.
 
-עבודת הצוות:
-עבודה בזוגות הוכחה כיעילה.
+Customer opinion:
 
-חוות דעת לקוח
+Implementation of topics studied (including materials from the lecture):
+Use versioning in a common way.
 
-ישום נושאים שנלמדו(כולל חומרים מההצאה):
-שימוש בניהול גרסאות בצורה משותפת.
+Work Experience in SCRUM.
 
-התנסות בעבודה בSCRUM.
+Time and effort assessments:
 
-הערכות זמן ומאמץ.
+Use open source.
 
-שימוש בקוד פתוח.
+Using DB (practice).
 
-שימוש בDB (תירגול).
+Using ANGULAR MATERIALS (practice).
 
-שימוש ב ANGULAR MATERIALS (תירגול).
+Effective code in language ANGULAR (practice).
 
-קוד יעיל בשפת ANGULAR (תירגול).
+Tasks:
 
-משימות
-
-הפצה כאן
+Distribution here
