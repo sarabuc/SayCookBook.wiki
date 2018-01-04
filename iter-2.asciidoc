@@ -20,10 +20,10 @@ Reasonable tracking of tasks due to initial experience with the product,Were inh
 Strengths in this iteration:
 Working in pairs is effective. There was a significant relative progress and the work of most of the team members
 
-נקודות תורפה באיטרציה זו:
-כאשר נגדיר משימות לעתיד יש צורך בהגדרה מדויקת ומפורטת יותר של הדרישות והציפיות של הצוות ממשימה זו ע"מ למנוע חוסר הבנה.
+Vulnerabilities in this iteration:
+When defining tasks for the future, there is a need for a more precise and detailed definition of the staff's demands and expectations from this task in order to avoid misunderstandings.
 
-הערכת זמן צריכה חישוב נוסף.
+ime estimation needs additional calculation.
 
 מצב נוכחי של המוצר:
 המוצר מכיל מבנה בסיסי מחובר היטב.
