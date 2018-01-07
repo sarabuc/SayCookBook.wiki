@@ -66,11 +66,3 @@ Effective code in language ANGULAR (practice).
 Distribution here
 
 [to the next iteration](https://github.com/sarabuc/SayCookBook/wiki/iter-3)
-## Iteration Goals
-## Task Management
-## Main Tasks panel
-## Team Goal
-## Meeting Summaries
-## Retrospective
-## In next iteration:
-## next iteration-3
