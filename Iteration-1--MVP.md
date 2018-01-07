@@ -78,4 +78,4 @@ Login page task - doesn't done, we waiting to learn by parasitic in next lessons
 Routeing task - not completed because we need to wait for create and deploy more components. 
 
 ## Next Iteration
-[to the next iteration](https://github.com/sarabuc/SayCookBook/wiki/iter-2)
+[to the next iteration](https://github.com/sarabuc/SayCookBook/wiki/iteration-2)
