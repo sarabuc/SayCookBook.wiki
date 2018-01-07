@@ -2,13 +2,13 @@
 https://github.com/sarabuc/SayCookBook/wiki/iter3[The next round]
  Includes test task planning and a round page.
 
-### Realization of the round
-###Summary Round \retrospective
+ ##  Realization of the round
+### Summary Round \retrospective
 we ב"ה got into things.
  we stiil have problems with some of our members that can not correctly work at our project- like get birth, wedding of a brother/sister or problems with the network of the computers.
 As a result we devided the tasks for turns and accordind. we will try to decrease gaps in the next turns. 
-### Taskbar Status
 
+### Taskbar Status
 image::https://github.com/sarabuc/SayCookBook/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png[לוח משימות בסיום הסבב]
 velocity
 Proper design of iteration content.
@@ -16,15 +16,15 @@ Proper design of iteration content.
 Relatively little time to specific functions.
 Reasonable tracking of tasks due to initial experience with the product,Were inhibited by our mutual misunderstanding of the team with certain preconceived things
 
-###Strengths in this iteration:
+### Strengths in this iteration:
 Working in pairs is effective. There was a significant relative progress and the work of most of the team members
 
-###Vulnerabilities in this iteration:
+### Vulnerabilities in this iteration:
 When defining tasks for the future, there is a need for a more precise and detailed definition of the staff's demands and expectations from this task in order to avoid misunderstandings.
 
 Time estimation needs additional calculation.
 
-###Current status of the product:
+### Current status of the product:
 The product contains a well-connected basic structure,Which includes:
 - preparation for dynamic presentation by users.
 
@@ -36,21 +36,21 @@ Code is efficient by using new tools of ANGULAR2
 
 The code is high quality.
 
-###Regulatory Compliance:
+### Regulatory Compliance:
 (70%) Product status must be updated with all team members.
 
-###Teamwork:
+### Teamwork:
 Working in pairs proved effective.
 Each member of  the group received the task according to her terms and capabilities. For example, we decided that whoever falls on the web will work on the wiki pages. Those who are more available will work on the code, and so on until the end of the tasks, so we all work on the project and progress as much as possible.
 
-###Customer opinion:
+### Customer opinion:
 
-###Implementation of topics studied (including materials from the lecture):
+### Implementation of topics studied (including materials from the lecture):
 Use versioning in a common way.
 
 Work Experience in SCRUM.
 
-###Time and effort assessments:
+### Time and effort assessments:
 
 Using open source.
 
@@ -60,7 +60,7 @@ Using ANGULAR MATERIALS (practice).
 
 Effective code in language ANGULAR (practice).
 
-###Tasks fot thr next iteration:
+### Tasks fot thr next iteration:
 
 
 Distribution here
