@@ -1,5 +1,5 @@
 # Planning the next round
-https://github.com/sarabuc/SayCookBook/wiki/iter3[The next round]
+https://github.com/sarabuc/SayCookBook/wiki/iter-3[The next round]
  Includes test task planning and a round page.
 
  ##  Realization of the round
