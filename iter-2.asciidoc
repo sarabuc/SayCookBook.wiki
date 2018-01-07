@@ -6,7 +6,7 @@ https://github.com/sarabuc/SayCookBook/wiki/iter3[The next round]
 ###Summary Round \retrospective
 we ב"ה got into things.
  we stiil have problems with some of our members that can not correctly work at our project- like get birth, wedding of a brother/sister or problems with the network of the computers.
-As a result we devided the tasks for turns. we will try to decrease gaps in the next turns. 
+As a result we devided the tasks for turns and accordind. we will try to decrease gaps in the next turns. 
 
 ### Taskbar Status
 
@@ -60,7 +60,8 @@ Using ANGULAR MATERIALS (practice).
 
 Effective code in language ANGULAR (practice).
 
-###Tasks:
+###Tasks fot thr next iteration:
+Each member of  the group received the task according to her terms and capabilities. For example, we decided that whoever falls on the web will work on the wiki pages. Those who are more available will work on the code, and so on until the end of the tasks, so we all work on the project and progress as much as possible.
 
 Distribution here
 
