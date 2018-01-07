@@ -61,6 +61,7 @@ Effective code in language ANGULAR (practice).
 * shira-app infrastructure,client scffolding, login page
 * devora-classes and DB structure,app infrastructure,login page
 
-Distribution here
-
+### Meeting Summary
+The weekly summary meeting took place through phone calls, in which we decided what was the best part for each of them that she could work on and promote the project.
+In the end, we sent an email with a summary of the division of roles. if someone thinks the job is not good for her, she can of course respond.
 [to the next iteration](https://github.com/sarabuc/SayCookBook/wiki/iter-3)
