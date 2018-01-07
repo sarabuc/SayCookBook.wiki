@@ -42,6 +42,7 @@ The code is high quality.
 
 ###Teamwork:
 Working in pairs proved effective.
+Each member of  the group received the task according to her terms and capabilities. For example, we decided that whoever falls on the web will work on the wiki pages. Those who are more available will work on the code, and so on until the end of the tasks, so we all work on the project and progress as much as possible.
 
 ###Customer opinion:
 
@@ -61,7 +62,7 @@ Using ANGULAR MATERIALS (practice).
 Effective code in language ANGULAR (practice).
 
 ###Tasks fot thr next iteration:
-Each member of  the group received the task according to her terms and capabilities. For example, we decided that whoever falls on the web will work on the wiki pages. Those who are more available will work on the code, and so on until the end of the tasks, so we all work on the project and progress as much as possible.
+
 
 Distribution here
 
