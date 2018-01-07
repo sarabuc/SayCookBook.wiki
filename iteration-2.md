@@ -1,27 +1,24 @@
-# Planning the next round
-https://github.com/sarabuc/SayCookBook/wiki/iter-3[The next round]
- Includes test task planning and a round page.
+# _** iteration 2**_
 
- ##  Realization of the round
-### Summary Round \retrospective
+***
+### Summary Round \retrospective:
 we ב"ה got into things.
- we stiil have problems with some of our members that can not correctly work at our project- like get birth, wedding of a brother/sister or problems with the network of the computers.
+we stiil have problems with some of our members that can not correctly work at our project- like get birth, wedding of a brother/sister or problems with the network of the computers.
 As a result we devided the tasks for turns and accordind. we will try to decrease gaps in the next turns. 
 
 ### Taskbar Status
-image::https://github.com/sarabuc/SayCookBook/blob/master/SayCookBook/תמונה1.png.png[Schedule tasks at the end of the cycle]
-velocity
-Proper design of iteration content.
+image::https://github.com/sarabuc/SayCookBook/blob/master/SayCookBook/תמונה1.png[Schedule tasks at the end of the cycle]
 
+velocity:
+Proper design of iteration content:
 Relatively little time to specific functions.
 Reasonable tracking of tasks due to initial experience with the product,Were inhibited by our mutual misunderstanding of the team with certain preconceived things
 
 ### Strengths in this iteration:
-Working in pairs is effective. There was a significant relative progress and the work of most of the team members
+Working in pairs is effective. There was a significant relative progress and the work of most of the team members.
 
 ### Vulnerabilities in this iteration:
 When defining tasks for the future, there is a need for a more precise and detailed definition of the staff's demands and expectations from this task in order to avoid misunderstandings.
-
 Time estimation needs additional calculation.
 
 ### Current status of the product:
@@ -47,11 +44,7 @@ Each member of  the group received the task according to her terms and capabilit
 
 ### Implementation of topics studied (including materials from the lecture):
 Use versioning in a common way.
-
 Work Experience in SCRUM.
-
-### Time and effort assessments:
-
 Using open source.
 
 Using DB (practice).
@@ -60,7 +53,8 @@ Using ANGULAR MATERIALS (practice).
 
 Effective code in language ANGULAR (practice).
 
-### Tasks fot thr next iteration:
+### Time and effort assessments:
+### Tasks fot the next iteration:
 
 
 Distribution here
