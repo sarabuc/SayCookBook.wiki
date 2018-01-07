@@ -11,7 +11,7 @@ As a result we devided the tasks for turns and accordind. we will try to decreas
 ### Taskbar Status
 
 image::https://github.com/sarabuc/SayCookBook/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png[לוח משימות בסיום הסבב]
-velocity
+velocity:
 Proper design of iteration content.
 
 Relatively little time to specific functions.
