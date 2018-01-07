@@ -55,13 +55,16 @@ Effective code in language ANGULAR (practice).
 
 ### Time and effort assessments:
 ### Tasks fot the next iteration:
-* tamar-create recipe list screen
-* racheli-create the ingredients screen
-* sara-create recipe screen-show/create/edit
-* shira-app infrastructure,client scffolding, login page
-* devora-classes and DB structure,app infrastructure,login page
+* tamar-Displays a recipe name and opens it by clicking it.
+* racheli-Everything related to documents - opening and updating pages.
+* sara-Connection of a recipe to DataBase.
+* shira-Screen-write what it reads and reading instructions.
+* devora-Arrange the home screen to see a real app.Reading commands by voice recognition.
 
 ### Meeting Summary
 The weekly summary meeting took place through phone calls, in which we decided what was the best part for each of them that she could work on and promote the project.
 In the end, we sent an email with a summary of the division of roles. if someone thinks the job is not good for her, she can of course respond.
+
+***
+
 [to the next iteration](https://github.com/sarabuc/SayCookBook/wiki/iter-3)
