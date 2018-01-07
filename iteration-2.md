@@ -55,7 +55,11 @@ Effective code in language ANGULAR (practice).
 
 ### Time and effort assessments:
 ### Tasks fot the next iteration:
-
+* tamar-create recipe list screen
+* racheli-create the ingredients screen
+* sara-create recipe screen-show/create/edit
+* shira-app infrastructure,client scffolding, login page
+* devora-classes and DB structure,app infrastructure,login page
 
 Distribution here
 
