@@ -31,9 +31,6 @@ Code is efficient by using angular-5 and library angular material.
 
 The code is high quality.
 
-### Regulatory Compliance:
-(70%) Product status must be updated with all team members.
-
 ### Teamwork:
 Working in pairs proved effective.
 Each member of  the group received the task according to her terms and capabilities. For example, we decided that whoever falls on the web will work on the wiki pages. Those who are more available will work on the code, and so on until the end of the tasks, so we all work on the project and progress as much as possible.
