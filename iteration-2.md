@@ -25,11 +25,9 @@ Time estimation needs additional calculation.
 The product contains a well-connected basic structure,Which includes:
 - preparation for dynamic presentation by users.
 
-- The automation page is ready and working as required.
-
 - Database access functionality for reading and writing data has been added to the code.
 
-Code is efficient by using new tools of ANGULAR2
+Code is efficient by using angular-5 and library angular material.
 
 The code is high quality.
 
@@ -40,20 +38,16 @@ The code is high quality.
 Working in pairs proved effective.
 Each member of  the group received the task according to her terms and capabilities. For example, we decided that whoever falls on the web will work on the wiki pages. Those who are more available will work on the code, and so on until the end of the tasks, so we all work on the project and progress as much as possible.
 
-### Customer opinion:
-
 ### Implementation of topics studied (including materials from the lecture):
 Use versioning in a common way.
 Work Experience in SCRUM.
 Using open source.
-
 Using DB (practice).
-
 Using ANGULAR MATERIALS (practice).
-
 Effective code in language ANGULAR (practice).
 
 ### Time and effort assessments:
+
 ### Tasks fot the next iteration:
 * tamar-Displays a recipe name and opens it by clicking it.
 * racheli-Everything related to documents - opening and updating pages.
