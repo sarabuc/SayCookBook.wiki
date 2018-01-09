@@ -1,6 +1,28 @@
 # _** iteration 2**_
 
 ***
+## Table of Contents
+-_ Summary Round \retrospective_
+
+-_Taskbar Status_
+
+-_velocity_
+
+-_Strengths in this iteration_
+
+-_Vulnerabilities in this iteration_
+
+_Current status of the product_
+
+-_Teamwork_
+
+-_Implementation of topics studied (including materials from the lecture)_
+
+-_Tasks fot the next iteration_
+
+-_Meeting Summary_
+
+-_next iteration-3_
 ### Summary Round \retrospective:
 we ב"ה got into things.
 we stiil have problems with some of our members that can not correctly work at our project- like get birth, wedding of a brother/sister or problems with the network of the computers.
@@ -10,7 +32,7 @@ As a result we devided the tasks for turns and accordind. we will try to decreas
 image::https://github.com/sarabuc/SayCookBook/blob/master/SayCookBook/תמונה1.png[Schedule tasks at the end of the cycle]
 
 velocity:
-Proper design of iteration content:
+Proper design of iteration content.
 Relatively little time to specific functions.
 Reasonable tracking of tasks due to initial experience with the product,Were inhibited by our mutual misunderstanding of the team with certain preconceived things
 
