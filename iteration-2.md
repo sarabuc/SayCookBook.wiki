@@ -39,14 +39,19 @@ Working in pairs proved effective.
 Each member of  the group received the task according to her terms and capabilities. For example, we decided that whoever falls on the web will work on the wiki pages. Those who are more available will work on the code, and so on until the end of the tasks, so we all work on the project and progress as much as possible.
 
 ### Implementation of topics studied (including materials from the lecture):
-Use versioning in a common way.
-Work Experience in SCRUM.
-Using open source.
-Using DB (practice).
-Using ANGULAR MATERIALS (practice).
-Effective code in language ANGULAR (practice).
+-Use versioning in a common way.
 
-### Time and effort assessments:
+-Work experience at SCRUM.
+
+-Time and effort assessments.
+
+-Use open source.
+
+-Using DB.
+
+-Using ANGULAR MATERIALS.
+
+-Effective code in ANGULAR language.
 
 ### Tasks fot the next iteration:
 * tamar-Displays a recipe name and opens it by clicking it.
