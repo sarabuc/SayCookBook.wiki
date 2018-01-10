@@ -1,6 +1,4 @@
-# _** iteration 2**_
 
-***
 ## Table of Contents
 -_ Summary Round \retrospective_
 
