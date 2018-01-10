@@ -5,6 +5,10 @@
 - advance search
 
 ## Task Management:
+- User interface finish - arrange icons and picture and menu - that not responsive or accordinate with the elements of their screen
+- Add fevorite option
+- Search by fevorite
+- Testing - by self, and by customer 
 
 ## Main Tasks panel:
 Schedule tasks at the start of the cycle
