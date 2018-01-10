@@ -30,9 +30,10 @@ As a result we devided the tasks for turns and accordind. we will try to decreas
 
 
 ### Taskbar Status
-[Schedule tasks at the end of the cycle]
-![](https://raw.githubusercontent.com/sarabuc/SayCookBook/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
-
+Schedule tasks at the start of the cycle
+![Strat of iteration 2](https://raw.githubusercontent.com/sarabuc/SayCookBook/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
+Schedule tasks at the end of the cycle
+![End of iteration 2](https://github.com/sarabuc/SayCookBook/blob/master/end_itr2.PNG)
 velocity:
 Proper design of iteration content.
 Relatively little time to specific functions.
