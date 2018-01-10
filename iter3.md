@@ -32,6 +32,6 @@ We concluded by e-mail the tasks that each one must complete.
 In case of need for help, we helped by telephone.
 
 ## In next iteration:
-
+we hope to finish the design,to complete all the screens and Testing and debugging.
 ## next iteration-4:
 [next iteration -4](https://github.com/sarabuc/SayCookBook/wiki/iteration-4)
