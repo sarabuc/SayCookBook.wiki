@@ -7,7 +7,10 @@
 ## Task Management:
 
 ## Main Tasks panel:
-
+Schedule tasks at the start of the cycle
+![Strat of iteration 3](https://github.com/sarabuc/SayCookBook/blob/master/strart_itr3.PNG)
+Schedule tasks at the end of the cycle
+![End of iteration 3](https://github.com/sarabuc/SayCookBook/blob/master/end_itr3.PNG)
 ## Team Goal:
 Writing the reading to the text on the screen, adding a recipe to DataBase,
 Optimize our app: Make our home screen "real".
