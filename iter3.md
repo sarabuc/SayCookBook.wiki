@@ -1,4 +1,6 @@
 ## Iteration Goals
+- search by kategory
+- 
 ## Task Management
 ## Main Tasks panel
 ## Team Goal
