@@ -26,7 +26,9 @@ we need to change the location of some icons.
 
 ### Process, Methods & Tools:
 *Angular5
+
 *Firebase
+
 *the cloud of  firebase.
 
 ## Meeting Summaries:
