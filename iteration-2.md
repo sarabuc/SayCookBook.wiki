@@ -47,7 +47,7 @@ Time estimation needs additional calculation.
 The product contains a well-connected basic structure,Which includes:
 - preparation for dynamic presentation by users.
 
-- Database access functionality for reading and writing data has been added to the code.
+- Database access functionality for reading and writing data has been added to the code,we used the best version.
 
 Code is efficient by using angular-5 and library angular material.
 
