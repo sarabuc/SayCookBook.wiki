@@ -22,14 +22,16 @@ Working in pairs is effective.
 Not all endpoints were examined, for example: if you entered a recipe that was too long, it was on the image.
 we need to change the location of some icons.
 
-Process, Methods & Tools:
+### Process, Methods & Tools:
 *Angular5
 *Firebase
-*the clouwd of  firebase.
+*the cloud of  firebase.
 
 ## Meeting Summaries:
 We concluded by e-mail the tasks that each one must complete.
 In case of need for help, we helped by telephone.
 
 ## In next iteration:
-## next iteration-4
+
+## next iteration-4:
+[next iteration -4](https://github.com/sarabuc/SayCookBook/wiki/iteration-4)
