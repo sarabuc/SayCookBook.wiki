@@ -31,6 +31,9 @@ we need to change the location of some icons.
 
 *the cloud of  firebase.
 
+Implementation of topics studied (including materials from the lecture):
+
+
 ## Meeting Summaries:
 We concluded by e-mail the tasks that each one must complete.
 In case of need for help, we helped by telephone.
