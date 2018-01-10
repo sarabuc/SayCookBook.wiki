@@ -14,6 +14,15 @@ Optimize your app: Make your home screen "real"
 Add icons that will give a more user interface to the user
 The recipe list screen - perfect it.
 
+###Strengths in this iteration:
+Working in pairs is effective.
+
+###Vulnerabilities in this iteration:
+ There still was a significant relative progress and the work of most of the team members.
+Not all endpoints were examined, for example: if you entered a recipe that was too long, it was on the image.
+we need to change the location of some icons.
+
+
 ## Meeting Summaries:
 We concluded by e-mail the tasks that each one must complete.
 In case of need for help, we helped by telephone.
