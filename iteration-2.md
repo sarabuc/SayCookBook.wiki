@@ -88,4 +88,4 @@ In the end, we sent an email with a summary of the division of roles. if someone
 
 ***
 
-[next iteration 3](https://github.com/sarabuc/SayCookBook/wiki/iter3)
+[iteration 3](https://github.com/sarabuc/SayCookBook/wiki/iteration-3)
