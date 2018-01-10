@@ -85,6 +85,4 @@ The weekly summary meeting took place through phone calls, in which we decided w
 In the end, we sent an email with a summary of the division of roles. if someone thinks the job is not good for her, she can of course respond.
 
 ***
-
-
-[https://github.com/sarabuc/SayCookBook/wiki/iter-3](iter 3)
+[next iteration](https://github.com/sarabuc/SayCookBook/wiki/iter3)
