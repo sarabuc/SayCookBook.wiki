@@ -29,7 +29,8 @@ we stiil have problems with some of our members that can not correctly work at o
 As a result we devided the tasks for turns and accordind. we will try to decrease gaps in the next turns. 
 
 ### Taskbar Status
-image::https://raw.githubusercontent.com/sarabuc/SayCookBook/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png[Schedule tasks at the end of the cycle]
+[Schedule tasks at the end of the cycle]
+![](https://raw.githubusercontent.com/sarabuc/SayCookBook/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
 
 velocity:
 Proper design of iteration content.
