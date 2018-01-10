@@ -10,12 +10,14 @@
 
 ## Team Goal:
 Writing the reading to the text on the screen, adding a recipe to DataBase,
-Optimize your app: Make your home screen "real"
+Optimize our app: Make our home screen "real".
 Add icons that will give a more user interface to the user
 The recipe list screen - perfect it.
 
 ### Strengths in this iteration:
 Working in pairs is effective.
+This iteration proved to us that with will power one can move forward and reach as far as possible.
+We made efforts to make progress as much as possible.
 
 ### Vulnerabilities in this iteration:
  There still was a significant relative progress and the work of most of the team members.
@@ -32,6 +34,7 @@ We concluded by e-mail the tasks that each one must complete.
 In case of need for help, we helped by telephone.
 
 ## In next iteration:
-we hope to finish the design,to complete all the screens and Testing and debugging.
+we hope to finish the design,to complete all the screens and begin to make Testing and debugging.
+
 ## next iteration-4:
 [next iteration -4](https://github.com/sarabuc/SayCookBook/wiki/iteration-4)
