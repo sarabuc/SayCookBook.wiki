@@ -28,6 +28,7 @@ we ב"ה got into things.
 we stiil have problems with some of our members that can not correctly work at our project- like get birth, wedding of a brother/sister or problems with the network of the computers.
 As a result we devided the tasks for turns and accordind. we will try to decrease gaps in the next turns. 
 
+
 ### Taskbar Status
 [Schedule tasks at the end of the cycle]
 ![](https://raw.githubusercontent.com/sarabuc/SayCookBook/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
