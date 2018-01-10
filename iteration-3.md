@@ -1,3 +1,4 @@
+**_iteration 3_**
 ## Iteration Goals
 - search by kategory
 - control recipe by botton: next/back/pusse
@@ -33,6 +34,9 @@ we need to change the location of some icons.
 
 Implementation of topics studied (including materials from the lecture):
 
+-Using ANGULAR MATERIALS.
+
+-Effective code in ANGULAR language.
 
 ## Meeting Summaries:
 We concluded by e-mail the tasks that each one must complete.
