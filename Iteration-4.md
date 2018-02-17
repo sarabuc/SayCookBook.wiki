@@ -1,0 +1,47 @@
+Iteration 4
+
+Iteration Goals:
+
+last iteration, complete the entire project and make ready to production.
+main goal is testing, manual QA:
+
+QA script:
+* Load project
+* Login
+* Home page including currect icons / routing / tootips, responsive
+* Menu - including all screens, right hrarchies, icons 
+* Shorcuts at the right top, responsive
+Screens:
+* Create recipe
+1. Name
+2. Received from
+3. Adding categories
+4. Adding image
+5. Adding ingredients
+6. Adding instructions
+* Move to show screen, see all details were inserted in visable nice look.
+* Ability to route to auto reading screen, conroled by buttons are by voice - 
+   test control words, order od ingredients / instructions.
+* Search, by name, by key words, category, image and product.
+* Settings screen is aplicable.
+* Share recipe
+
+Bugs founded responsebility:
+Recipe creation / editing / Share- Sara
+Recipe list / search / show - Tamar
+Setting / Read screens - Shira
+Home page / Menu / control reading (input / output) - Devorah
+
+Main Tasks panel:
+Taskes condition at the end of iteration 3 - begining of 4:
+
+
+Team Goal:
+Meeting last dead line, testing according plan, bugs fixing, final commits.
+
+Strengths in this iteration:
+Reviewing intire project. team work, tesing eachothers code.
+ 
+
+Meeting Summaries:
+Mainly emails of feedback and bugs reporting, inclding steps to repreduce and screenshots.
