@@ -1,17 +1,17 @@
-Iteration 4
+# Iteration 4
 
-Iteration Goals:
+## Iteration Goals:
 
 last iteration, complete the entire project and make ready to production.
 main goal is testing, manual QA:
 
-QA script:
+### QA script:
 * Load project
 * Login
 * Home page including currect icons / routing / tootips, responsive
 * Menu - including all screens, right hrarchies, icons 
 * Shorcuts at the right top, responsive
-Screens:
+### Screens:
 * Create recipe
 1. Name
 2. Received from
@@ -32,16 +32,22 @@ Recipe list / search / show - Tamar
 Setting / Read screens - Shira
 Home page / Menu / control reading (input / output) - Devorah
 
-Main Tasks panel:
+## Main Tasks panel:
 Taskes condition at the end of iteration 3 - begining of 4:
+### Iteration 4 - planning
 
+![Iteration 4 - planning](https://github.com/sarabuc/SayCookBook/blob/master/sprint%204%20planning.PNG)
 
-Team Goal:
+### Iteration 4 - actual
+
+![Iteration 4 - actual](https://github.com/sarabuc/SayCookBook/blob/master/sprint%204%20actual.PNG)
+
+## Team Goal:
 Meeting last dead line, testing according plan, bugs fixing, final commits.
 
-Strengths in this iteration:
+## Strengths in this iteration:
 Reviewing intire project. team work, tesing eachothers code.
  
 
-Meeting Summaries:
+## Meeting Summaries:
 Mainly emails of feedback and bugs reporting, inclding steps to repreduce and screenshots.
