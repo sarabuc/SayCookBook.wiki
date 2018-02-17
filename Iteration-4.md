@@ -11,14 +11,14 @@ main goal is testing, manual QA:
 * Home page including currect icons / routing / tootips, responsive
 * Menu - including all screens, right hrarchies, icons 
 * Shorcuts at the right top, responsive
-### Screens:
+  ### Screens:
 * Create recipe
-1. Name
-2. Received from
-3. Adding categories
-4. Adding image
-5. Adding ingredients
-6. Adding instructions
+  1. Name
+  2. Received from
+  3. Adding categories
+  4. Adding image
+  5. Adding ingredients
+  6. Adding instructions
 * Move to show screen, see all details were inserted in visable nice look.
 * Ability to route to auto reading screen, conroled by buttons are by voice - 
    test control words, order od ingredients / instructions.
