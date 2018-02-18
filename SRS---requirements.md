@@ -250,8 +250,8 @@ Create Category:
 ### Table of tasks from the survey 
 | # |  Topic  | Action required |Responsibly|
 |---|-------------------------|------------|------------|
-| 1 |Application functionality|Final decision on application performance|all the group|
-| 2 |User experience|PROTOTYPE design and dispatch to customer|Dvora|
+| 1 |Application functionality|Final decision on application performance|All group members|
+| 2 |User experience|PROTOTYPE design and dispatch to customer|Devorah|
 
 [Team Member]: https://github.com/sarabuc/SayCookBook/wiki/Team
 [ng-speech-recognition]: https://www.npmjs.com/package/ng-speech-recognition
