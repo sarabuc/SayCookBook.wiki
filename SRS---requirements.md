@@ -234,8 +234,8 @@ Create Category:
 |---|-------------------------|------------|
 | 1 |Name of project|SayCookBook |
 | 2 |Customer representatives (reviewers)|Pnina Schwartz|
-| 3 | The date and place of the meeting |Correspondence via e-mail |
-| 4 |Participants' names|An email that writes to our entire correspondence group|
+| 3 |The date and place of the meeting |Correspondence via online meeting (screen sharing and emails) in 5.11.2017 |
+| 4 |Participants' names| Devorah, Tamar, Sara, Racheli and Shira|
 
 ## [Our correspondence]
 
