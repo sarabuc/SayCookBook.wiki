@@ -264,4 +264,3 @@ Create Category:
 [Shira Segal]: https://github.com/shirasegal/
 [Rachel Abu]: https://github.com/racheliabbou
 [Sara Erenraich]: https://github.com/sarabuc/
-[Hodaya Dahary]
