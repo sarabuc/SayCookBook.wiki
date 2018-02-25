@@ -44,13 +44,14 @@ We already have been asked by many women to use and enjoy this app once it is re
 The team work in the project was very challenging and required us to give a lot of respect, mutual understanding and listening among the team members. Most of our meetings were in correspondence or in a distant discourse, which required a great challenge of patience and listening to the other's thinking. 
 When we had an disagreement about something, for example, whether to present the recipe on a separate page for viewing and hearing or one of the pages we talked to each one, each claimed its claim, listened to the other, and finally decided to go for a variety of reasons.
 
-* Each of the members of the team who had experience in certain fields contributed to this issue and also assisted others in their missions on the subject
+* Each of the members of the team who had experience in certain fields contributed to this issue and also assisted others in their missions on the subject.
 
 * During the development we invested more in the innovative and important part of the application and less in the banal parts, we preferred to invest in audio, to give more options and the possibility to play characteristics than to invest in login and authentication.
 
-* במהלך הפיתוח הקפדנו להראות את האפליקציה בשלביה השונים למשתמשים שונים כדי לקבל מהם אינדיקציה למובנות האפליקציה ולהבין כיצד האפליקציה נוחה לעיין ברורה ומובנת בעין המשתמש. הקפדנו גם לעבוד לפי סיפורי המשתמשים ולדאוג למלא את צרכיהם 
+* During the development, we made sure to show the application in its various stages to different users in order to give them an indication of the comprehension of the application and understand how the application is easy to use and understandable user eye. 
+We also made sure to follow the stories of our users and make sure to meet their needs.
 
-* במציאת באגים ובעיות העבודה של השניה הערנו בצורה יפה מבלי לזלזל ע"י שליחת מייל אישי או פניה אישית ודיווח על הבעיה בכבוד
+* When we found bugs then we said nicely without disparaging by sending a personal email or personal contact and reporting the problem with dignity.
 
 
 ## Team Communication
