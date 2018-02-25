@@ -39,13 +39,14 @@ We already have been asked by many women to use and enjoy this app once it is re
 9. Positively challenging dishonesty or destructive behaviour 
 10. No ego
 
-* ישום למעשה:
+* Implementation:
 
-עבודת הצוות בפרוייקט היתה מאתגרת מאד ודרשה ממנו לתת הרבה כבוד, הבנה הדדית והקשבה בין  חברי הצוות, לרוב מפגשי הסיכום שלנו היו בתכתובות או בשיח מרוחק, זה דרש ממנו אתגר לא קטן של סבלנות  והקשבה לחשיבה של האחר. כאשרהיתה ביננו אי הסכמה על משהוא , למשל האם להציג את המתכון בעמוד נפרד לצפיה ולשמיעה  או לאחד בין העמודים נידברנו ביננו, כל אחת טענה את טענתה, הקשבנו לדברי השניה והחלטנו לבסוף ללכת על דרך מסויימת מסיבות שונות
+The team work in the project was very challenging and required us to give a lot of respect, mutual understanding and listening among the team members. Most of our meetings were in correspondence or in a distant discourse, which required a great challenge of patience and listening to the other's thinking. 
+When we had an disagreement about something, for example, whether to present the recipe on a separate page for viewing and hearing or one of the pages we talked to each one, each claimed its claim, listened to the other, and finally decided to go for a variety of reasons.
 
-* כל אחת מחברות הצוות שהיה לה נסיון בתחומים מסוימים, תרמה לנושא הזה ועזרה גם לאחרות במשימותיהם בנושא
+* Each of the members of the team who had experience in certain fields contributed to this issue and also assisted others in their missions on the subject
 
-* במהלך הפיתוח השקענו יותר בחלק החשוב והחדשני של האפליקציה ופחות בחלקים הבנאליים, העדפנו להשקיע בשמע, לתת יותר אופציות ואפשרות לשחק במאפיינים מאשר להשקיע בלוגין 
+* During the development we invested more in the innovative and important part of the application and less in the banal parts, we preferred to invest in audio, to give more options and the possibility to play characteristics than to invest in login and authentication.
 
 * במהלך הפיתוח הקפדנו להראות את האפליקציה בשלביה השונים למשתמשים שונים כדי לקבל מהם אינדיקציה למובנות האפליקציה ולהבין כיצד האפליקציה נוחה לעיין ברורה ומובנת בעין המשתמש. הקפדנו גם לעבוד לפי סיפורי המשתמשים ולדאוג למלא את צרכיהם 
 
