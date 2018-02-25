@@ -13,11 +13,13 @@ To access the code send an email to group with an explanation why do you need th
 * Put attention - The application will not work without internet conection.
 * BUG- there will be in the github a project tab upon entry will see all bug listed the bug column as well as done part and in progress. in order to work on it assign yourself .
 
-## טיפול ועמידות המוצר לתקלות שונות
-* באפליקציה בוצעו בדיקות תקינות לקלט ע"י שימוש בתבניות קלט מובנות.
-* נבדקו וטופלו מקרים חריגים כמו קלט ארוך מדי, וקלטים שונים כמו אי הזנת ערך במקום המאפשר זאת, נתינת ערך ברירת מחדל ובשדות מנדטוריים חיוב מתן ערך.
+## Handling and protecting the product from various faults
+* Integrity checks for input using built-in input formats.
+* Handling unusual cases such as input too long, and various inputs such as not entering value in a place that allows it, giving a default value
+* Mandatory provision of mandatory fields.
 
-## [אולי צריך להוסיף פה מידע על אבטחת המוצר לא יודעת מ...]
+## Product Security
+* When a user is identified only he can create a recipe, edit a new recipe and share a recipe
 
 ## Task Managment
 * [Product Backlog]
