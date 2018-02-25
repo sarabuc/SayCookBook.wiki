@@ -19,7 +19,8 @@ To access the code send an email to group with an explanation why do you need th
 * Mandatory provision of mandatory fields.
 
 ## Product Security
-* When a user is identified only he can create a recipe, edit a new recipe and share a recipe
+* When a user is identified only he can create a recipe, edit a new recipe and share a recipe.
+It should have happened that when a user login to the system then security and authentication would be stronger (possible through Google)
 
 ## Task Managment
 * [Product Backlog]
