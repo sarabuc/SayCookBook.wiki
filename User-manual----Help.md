@@ -1,10 +1,11 @@
 פרטים כללים על המוצר
 ### כללי:
-* אין צורך להתקין את האפליקציה, פשוט להיכנס ל[link]  ואנחנו בתוך האפליקציה
+* No need to install the application, just log in to the [link] and we are inside the app
 
-* ניתן להשתמש באפליקציה כמשתמש פרטי בצורה זו כל המתכונים יישמרו במאגר אישי, ניתן גם לא להיכנס לחשבון האישי, כך שיוצגו למשתמש כל המתכונים של המשתמשים שלא עבדו דרך החשבון שלהם
+* The application can be used as a private user in this way, all recipes will be stored in a personal database.
+ You can also not login to your personal account, and all user recipes that did not work through their account will be shown to the user
 
-* לדיווח על בעיות באפליקציה ,לבקשות לשיפורים וליצירת קשר עם המתכננים ניתן ליצור קשר  דרך [דף צור] קשר באפליקציה
+* To report app issues, requests for improvements and contact us can be contacted through the [Contact Page] link in the app
 ### 1. Actions on a recipe
 - Add
 - Edit
@@ -21,6 +22,6 @@
 - Play preparation instructions
 ### 3. Share Recipe
 
-[Link to Prototype]
+[Contact Page]: https://github.com/sarabuc/SayCookBook/issues?q=is%3Aopen+is%3Aissue+label%3Abug
 [link]:https://say-cook-book-group.firebaseapp.com/
 [Link to Prototype]:https://github.com/sarabuc/SayCookBook/wiki/Prototype
