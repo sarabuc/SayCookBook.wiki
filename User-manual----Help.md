@@ -1,5 +1,5 @@
 פרטים כללים על המוצר
-### כללי:
+### General:
 * No need to install the application, just log in to the [link] and we are inside the app
 
 * The application can be used as a private user in this way, all recipes will be stored in a personal database.
