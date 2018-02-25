@@ -69,4 +69,36 @@ Mainly emails of feedback and bugs reporting, inclding steps to repreduce and sc
 
  רשמו את שלשת הלקחים העיקריים שלמדתם מהפרויקט שליווה את הקורס. הלקחים יוכלו להיות לפי שלבי הפרויקט השונים (הצעה, דרישות, תיכון, בדיקות, מימוש, עבודת צוות, עבודה עם הלקוח וכדו'), מה עבד טוב? מה פחות? מה תעשו אחרת בפרויקט הבא? עם אילו אתגרים והתמודדתם? כיצד ניהול הסיכונים השפיע? האם הרצאות האורח נתנו פרספקטיבה שונה? אלו כלים סייעו ואלו פחות? האם העבודה מול הלקוח הייתה משמעותית ותורמת? האם יש לכם תכניות להמשיך את פיתוח המוצר\להעביר אותו לקוד פתוח וכדו'?
 
+## Screenshots:
 
+Homepage in webpage:
+
+![homepage-big](https://github.com/sarabuc/SayCookBook/blob/master/homepage_big.PNG)
+
+Homepage in application page:
+
+![homepage-small](https://github.com/sarabuc/SayCookBook/blob/master/homepage_small.PNG)
+
+Login page:
+
+![login](https://github.com/sarabuc/SayCookBook/blob/master/login.png)
+
+Search recipe:
+
+![search](https://github.com/sarabuc/SayCookBook/blob/master/search.png)
+
+Sidebar menu:
+
+![sidebar](https://github.com/sarabuc/SayCookBook/blob/master/menu.png)
+
+Reader recipe:
+
+![reader](https://github.com/sarabuc/SayCookBook/blob/master/reader.png)
+
+Voice setting:
+
+![setting](https://github.com/sarabuc/SayCookBook/blob/master/setting.png)
+ 
+Show recipe:
+
+![show](https://github.com/sarabuc/SayCookBook/blob/master/show.png)
