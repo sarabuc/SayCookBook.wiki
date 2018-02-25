@@ -89,3 +89,11 @@ Show recipe:
 Fevorite category:
 
 ![fevorite](https://github.com/sarabuc/SayCookBook/blob/master/fevorite.png)
+
+Share recipe:
+
+![share](https://github.com/sarabuc/SayCookBook/blob/master/share.png)
+
+Share list of recipe:
+
+![share-list](https://github.com/sarabuc/SayCookBook/blob/master/share-list.png)
