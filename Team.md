@@ -61,4 +61,4 @@ As some of us are working in the industry. gitter is blocked by many companies. 
 
 <br>
 
-**&copy; All copyrights are reserved to Say CookBook By Tamar, Shira, Sara, Rachel, Hodya and Devorah**
+**&copy; All copyrights are reserved to Say CookBook By Tamar, Shira, Sara, Rachel, Hodaya and Devorah**
