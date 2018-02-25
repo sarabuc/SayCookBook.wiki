@@ -1,4 +1,3 @@
-פרטים כללים על המוצר
 ### General:
 * No need to install the application, just log in to the [link] and we are inside the app
 
