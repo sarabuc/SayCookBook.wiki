@@ -60,5 +60,14 @@ Homepage in webpage:
 Homepage in application page:
 ![homepage-small](https://github.com/sarabuc/SayCookBook/blob/master/homepage_small.PNG)
 
-Search:
+Login page:
+![login](https://github.com/sarabuc/SayCookBook/blob/master/login.png)
+
+Search recipe:
 ![search](https://github.com/sarabuc/SayCookBook/blob/master/search.png)
+
+Sidebar menu:
+![sidebar](https://github.com/sarabuc/SayCookBook/blob/master/menu.png)
+
+Reader recipe:
+![reader](https://github.com/sarabuc/SayCookBook/blob/master/reader.png)
