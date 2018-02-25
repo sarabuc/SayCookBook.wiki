@@ -42,6 +42,10 @@ Taskes condition at the end of iteration 3 - begining of 4:
 
 ![Iteration 4 - actual](https://github.com/sarabuc/SayCookBook/blob/master/sprint%204%20actual.PNG)
 
+## Out Of Scope:
+Two out of the 4 out of scope issues were implemented. emails when sharing were not implemented.
+Advance shearch and share were done. 
+
 ## Team Goal:
 Meeting last dead line, testing according plan, bugs fixing, final commits.
 
