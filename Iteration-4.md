@@ -55,7 +55,10 @@ Mainly emails of feedback and bugs reporting, inclding steps to repreduce and sc
 ## Screenshots:
 
 Homepage in webpage:
-![homepage-big](https://github.com/sarabuc/SayCookBook/blob/master/sprint%204%20actual.PNG)
+![homepage-big](https://github.com/sarabuc/SayCookBook/blob/master/homepage_big.PNG)
 
 Homepage in application page:
-![homepage-small](https://github.com/sarabuc/SayCookBook/blob/master/sprint%204%20actual.PNG)
+![homepage-small](https://github.com/sarabuc/SayCookBook/blob/master/homepage_small.PNG)
+
+Search:
+![search](https://github.com/sarabuc/SayCookBook/blob/master/search.png)
