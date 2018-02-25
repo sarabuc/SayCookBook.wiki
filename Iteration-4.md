@@ -51,3 +51,11 @@ Reviewing intire project. team work, tesing eachothers code.
 
 ## Meeting Summaries:
 Mainly emails of feedback and bugs reporting, inclding steps to repreduce and screenshots.
+
+## Screenshots:
+
+Homepage in webpage:
+![homepage-big](https://github.com/sarabuc/SayCookBook/blob/master/sprint%204%20actual.PNG)
+
+Homepage in application page:
+![homepage-small](https://github.com/sarabuc/SayCookBook/blob/master/sprint%204%20actual.PNG)
