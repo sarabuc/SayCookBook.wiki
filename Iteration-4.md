@@ -62,14 +62,15 @@ Mainly emails of feedback and bugs reporting, inclding steps to repreduce and sc
 
 * Teamwork - Teamwork is a difficult but very effective task. You must hear all parties, respect everyone to agree when everyone thinks differently from me. When working with several brains, we examine each direction from several aspects. The most optimal solution can be reached, a comprehensive examination is given to end cases. There is a varied opinion regarding any work that has been done to enable updates and changes in order to reach the best program
 
-* תכנון - חשיבות עמידה בזמנים ועבודה על מטלות לפי לוח זמנים קבוע מראש, קשה מאד לשער כמה זמן יקח לפתח כל דבר ולחלק את העבודה בצורה הוגנת על ציר הזמן,ישנם משימות הנראות קשות והן מתבצעות במהירות וישנן משימות שתוכננו לטווח קצר אך הן למעשה דרשו עבודה רבה יותר, כיוון שעבדנו בשיטת אג'יל יכולנו בעצם להיות יותר גמישים,. בכל פעם בסיכום הסבב דנו במשימו שצלחנו ובאלו שלא , מה שקרה בתחילה לקח לנו הרבה זמן להיכנס לעניינים והיו פעולות שדחינו והחלטנו להוציא אותם מהפיתוח הראשוני של האפליקציה לבסוף לאחר שהתמקצענו והתנסנו בכתיבה בשפה החדשה הצלחנו להשלים את משימות אלו. התכנוןהוא אכן חשוב, הוא נותן אומדן וכיוון לפעילויות השונות הן ע"פ הקושי והן על פי החשיבות. צורת העבודה שלנו בסבבים איפשרה לנו מעט יותרגמישות ושינויים מהתכנון המקורי. הלקח הנלמד מכך הוא שתמיד תחילת הפרוייקט לוקחת יותר זמן הן של הלמידה והן של הקמת התשתיות וכו' ולכן חשוב לתת לכך התייחסות וזמן.
+* Planning - The importance of scheduling and working on tasks according to a predetermined schedule. It is very difficult to imagine how long it will take to develop everything and distribute the work fairly according to time. There are tasks that look difficult and are carried out quickly and there are tasks that were planned for the short time but they actually required more work , Because we were working with the Agil system, we could actually be more flexible! Each time we had a round, we discussed what we had done and who did not.
+The result - initially took us a long time to get involved and there were actions that we rejected and decided to remove them from the initial development of the application Finally, after we specialized and tried to write in the new language we were able to complete these tasks. The lesson learned from this is that the beginning of the project always takes more time, both learning and establishing the infrastructure Etc. Therefore it is important to give this reference and time.
 
-* בדיקות - שלב זה הוא קריטי מאד , חשוב לבצע בדיקות בכל שלבי הפיתוח, תיקון תקלה אחרי הזמן גורר עבודה רבה יותר והרבה שינויים בקוד, עבודה בצורה נכונה בה בכל שלב לאחר סיום כתיבת הקוד ואפילו במהלכו פותר וחוסך הרבה זמן בהמשך  כדאי גם לבצע את הבדיקות על ידי אנשים שונים מאלו שפיתחו את הקוד, בצורה כזו ניתן לגלות בעיות נוספות ושונות, כגון ממשק ושתמש ברור וכו' 
+* Testing - This stage is very critical, it is important to perform tests at all stages of development, correcting the problem after the time dragging a lot more work and a lot of changes to the code, working correctly at each stage after completing the code writing and even during the solves and saves a lot of time later you should also perform the tests on By different people from those who developed the code, in this way you can discover other and different problems, such as interface and clear use, etc.
 
-* במהלך פיתוח הפרוייקט התמודדנו עם אתגרים רבים ושונים
-   * שימוש בספריות שמע ודיבור
-   * חיבור למסד נתונים זמן אמת
-   * עיצוב מסכים בטכנולוגיה חדשה שנלמדה על ידינו angular, bootstrap[נראה לי שככה כותבים] ,   angular materials.
+* During the development of the project we had many different challenges
+   * Using audio and speech libraries
+   * Connection to real time database
+   * Design screens with new technology taught by us: angular, bootstrap, angular materials.
 
 
 ### המשך בנית הפרוייקט
