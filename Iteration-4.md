@@ -82,7 +82,7 @@ The code is also open to download from Github with the possibility to update and
 Git, Github, Angular5, Firebase
 
 ### Manual Help
-To use you can see instractions [here] 
+To use you can see instractions [here](https://github.com/sarabuc/SayCookBook/wiki/User-manual----Help)
 
 ## Screenshots:
 
@@ -129,4 +129,3 @@ Share recipe:
 Share list of recipe:
 
 ![share-list](https://github.com/sarabuc/SayCookBook/blob/master/share-list.png)
-[here](https://github.com/sarabuc/SayCookBook/wiki/User-manual----Help)
