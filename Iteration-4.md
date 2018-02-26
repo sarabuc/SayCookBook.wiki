@@ -73,9 +73,10 @@ The result - initially took us a long time to get involved and there were action
    * Design screens with new technology taught by us: angular, bootstrap, angular materials.
 
 
-### המשך בנית הפרוייקט
+### Further development of the project
 
-* המשך בנית הפרוייקט יעשה ע"י כל  אחת מבנות הקבוצה החפצה להמשיך ולעבוד עליו תוך מתן זכויות יוצרים לכל אחת מבנות הקבוצה כמו כן הקוד פתוח להורשה מהאינטרנט עם אפשרות לעדכן ולשלוח לנו בקשה להוספת השינויים הרצויים, באם נראה שהאפליקציה צוברת עניין רב , נחשוב להתחיל לגבות תשלום עבר שימוש מרובה באפליקציה כגון משתמש שירצה לשמור יותר מחמישים מתכונים יצטרך לשלם סכום פעוט על כל מתכון נוסף.
+* The project will be built by each of the members of the group who wishes to continue working on it while providing copyrights to each of the group members. 
+The code is also open to download from Github with the possibility to update and send us a request to add the desired changes. Has been widely used in the app such as a user who wants to save more than fifty recipes and will have to pay a little amount on each additional recipe.
 
 ###  כיצד ניהול הסיכונים השפיע? 
 
