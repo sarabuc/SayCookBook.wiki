@@ -78,12 +78,8 @@ The result - initially took us a long time to get involved and there were action
 * The project will be built by each of the members of the group who wishes to continue working on it while providing copyrights to each of the group members. 
 The code is also open to download from Github with the possibility to update and send us a request to add the desired changes. Has been widely used in the app such as a user who wants to save more than fifty recipes and will have to pay a little amount on each additional recipe.
 
-###  כיצד ניהול הסיכונים השפיע? 
-
-### לו כלים סייעו ואלו פחות?
-
-
- רשמו את שלשת הלקחים העיקריים שלמדתם מהפרויקט שליווה את הקורס. הלקחים יוכלו להיות לפי שלבי הפרויקט השונים (הצעה, דרישות, תיכון, בדיקות, מימוש, עבודת צוות, עבודה עם הלקוח וכדו'), מה עבד טוב? מה פחות? מה תעשו אחרת בפרויקט הבא? עם אילו אתגרים והתמודדתם? כיצד ניהול הסיכונים השפיע? האם הרצאות האורח נתנו פרספקטיבה שונה? אלו כלים סייעו ואלו פחות? האם העבודה מול הלקוח הייתה משמעותית ותורמת? האם יש לכם תכניות להמשיך את פיתוח המוצר\להעביר אותו לקוד פתוח וכדו'?
+### Useful tools
+Git, Github, Angular5
 
 ## Screenshots:
 
