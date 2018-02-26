@@ -129,4 +129,4 @@ Share recipe:
 Share list of recipe:
 
 ![share-list](https://github.com/sarabuc/SayCookBook/blob/master/share-list.png)
-[here]:(https://github.com/sarabuc/SayCookBook/wiki/User-manual----Help)
+[here](https://github.com/sarabuc/SayCookBook/wiki/User-manual----Help)
