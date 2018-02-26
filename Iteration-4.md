@@ -79,7 +79,10 @@ The result - initially took us a long time to get involved and there were action
 The code is also open to download from Github with the possibility to update and send us a request to add the desired changes. Has been widely used in the app such as a user who wants to save more than fifty recipes and will have to pay a little amount on each additional recipe.
 
 ### Useful tools
-Git, Github, Angular5
+Git, Github, Angular5, Firebase
+
+### Manual Help
+To use you can see instractions [here] 
 
 ## Screenshots:
 
@@ -126,3 +129,4 @@ Share recipe:
 Share list of recipe:
 
 ![share-list](https://github.com/sarabuc/SayCookBook/blob/master/share-list.png)
+[here]:(https://github.com/sarabuc/SayCookBook/wiki/User-manual----Help)
