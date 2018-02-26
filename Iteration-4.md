@@ -56,11 +56,11 @@ Reviewing intire project. team work, tesing eachothers code.
 ## Meeting Summaries:
 Mainly emails of feedback and bugs reporting, inclding steps to repreduce and screenshots.
 
-## סיכום פרוייקט
+## Project Summary
 
-### לקחים:
+### Conclusions:
 
-* עבודת צוות - עבודת צוות היא משימה קשה אך מאד יעילה,יש לשמוע את כל הצדדים, לכבד את כולם להסכים כשכולם חושבים אחרת ממני. כאשר עובדים עם כמה מוחות נבחן כל כיוון מכמה הבטים ניתן להגיע לפתרון האופטימאלי ביותר, ניתנת בחינה מקיפה למקרי קצה, נשמעת דעה מגוונת לגבי כל עבודה שנעשתה המאפשרת עדכונים ושינויים כדי להגיע לתכנית הטובה ביותר
+* Teamwork - Teamwork is a difficult but very effective task. You must hear all parties, respect everyone to agree when everyone thinks differently from me. When working with several brains, we examine each direction from several aspects. The most optimal solution can be reached, a comprehensive examination is given to end cases. There is a varied opinion regarding any work that has been done to enable updates and changes in order to reach the best program
 
 * תכנון - חשיבות עמידה בזמנים ועבודה על מטלות לפי לוח זמנים קבוע מראש, קשה מאד לשער כמה זמן יקח לפתח כל דבר ולחלק את העבודה בצורה הוגנת על ציר הזמן,ישנם משימות הנראות קשות והן מתבצעות במהירות וישנן משימות שתוכננו לטווח קצר אך הן למעשה דרשו עבודה רבה יותר, כיוון שעבדנו בשיטת אג'יל יכולנו בעצם להיות יותר גמישים,. בכל פעם בסיכום הסבב דנו במשימו שצלחנו ובאלו שלא , מה שקרה בתחילה לקח לנו הרבה זמן להיכנס לעניינים והיו פעולות שדחינו והחלטנו להוציא אותם מהפיתוח הראשוני של האפליקציה לבסוף לאחר שהתמקצענו והתנסנו בכתיבה בשפה החדשה הצלחנו להשלים את משימות אלו. התכנוןהוא אכן חשוב, הוא נותן אומדן וכיוון לפעילויות השונות הן ע"פ הקושי והן על פי החשיבות. צורת העבודה שלנו בסבבים איפשרה לנו מעט יותרגמישות ושינויים מהתכנון המקורי. הלקח הנלמד מכך הוא שתמיד תחילת הפרוייקט לוקחת יותר זמן הן של הלמידה והן של הקמת התשתיות וכו' ולכן חשוב לתת לכך התייחסות וזמן.
 
